@@ -39,6 +39,8 @@ The Left display's F1 and F2 keys offer restart and shutdown with confirmation. 
 
 ## Files and credits
 
+The repository contains the editable skin definitions and helper code for review. For a working copy with artwork, compiled helpers, libraries and license notices, use the **.rmskin** or **Anvil_LHM_1.0.1_Source.zip** asset. GitHub’s automatic source downloads omit those files.
+
 The [release](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/releases/tag/v1.0.1) includes the installer and an editable source archive. The installer also contains the skin definitions, Lua scripts, C# helper sources and build commands. See [third-party notices](ThirdParty.txt) for dependency licenses and upstream sources.
 
 Created by RekkitC15. Unofficial fan project, unaffiliated with Cloud Imperium Games. All trademarks belong to their respective owners.
