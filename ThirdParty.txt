@@ -1,0 +1,46 @@
+ANVIL LHM    /    THIRD-PARTY COMPONENTS
+
+The monitoring DLLs are unmodified files from the .NET Framework build
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/tag/v0.9.6
+
+Mozilla Public License 2.0
+Source code for the covered components is available at the URLs below.
+Each project retains its own copyright. See the corresponding license
+files in the Licenses directory.
+
+LibreHardwareMonitorLib.dll 0.9.6    LibreHardwareMonitor contributors
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+Licenses\LHM.txt
+
+BlackSharp.Core.dll 1.0.7    Florian K.
+https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0
+Licenses\BlackSharp.txt
+
+DiskInfoToolkit.dll 1.1.2    Florian K.
+https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea
+Licenses\Disk.txt
+
+RAMSPDToolkit-NDD.dll 1.4.2    Florian K.
+https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce
+Licenses\RAM.txt
+
+HidSharp.dll 2.6.4    James F. Bellinger
+https://github.com/IntergatedCircuits/HidSharp
+Licenses\Hid.txt
+
+System.Buffers 4.6.1, System.Memory 4.6.3, System.Numerics.Vectors 4.6.1
+and System.Runtime.CompilerServices.Unsafe 6.1.2
+Copyright Microsoft Corporation. All rights reserved.
+https://github.com/dotnet/runtime
+Licenses\Net.txt
+
+PawnIO_setup.exe 2.2.0.0    Copyright 2026 namazso <admin@namazso.eu>
+https://pawnio.eu/
+The signed installer is redistributed unmodified under its embedded
+redistribution notice. No driver is installed automatically. The
+installer's own terms apply. Use at your own risk.
+
+This is an unofficial fan-made Rainmeter suite. The included artwork
+and names remain subject to their respective owners' rights. This
+package is not affiliated with or endorsed by Cloud Imperium Games.
+Rainmeter, JoyToKey, OBS Studio and RSI Launcher are not included.

@@ -1,0 +1,163 @@
+ANVIL LHM    /    1.0.1                                      RekkitC15
+F7C-M MK II    //    Rainmeter multi-function displays
+======================================================================
+
+01    INSTALL AND LAUNCH
+
+Use 64-bit Windows 10 (1809 or newer) or Windows 11 and Rainmeter 5
+or newer. Install Rainmeter first from https://www.rainmeter.net/
+The included helpers use Windows .NET Framework 4.7.2 or newer.
+If needed, get 4.8 at https://dotnet.microsoft.com/download/dotnet-framework
+
+1. Double-click Anvil_LHM_1.0.1.rmskin. Review the package, leave the
+   option to load included skins selected, and click Install.
+2. In ANVIL // MFD SETUP, choose LOAD DISPLAYS. This opens Left,
+   Chrono and Right. Left starts the bundled local sensor reader.
+   You can use the dashboards before setting up CPU temperature.
+3. If the setup panel is missing, open Manage Rainmeter from its tray
+   icon. Expand Anvil_LHM > Start and double-click Start.ini. Use the
+   same tree to load or unload Left, Chrono and Right individually.
+
+The suite has its own Anvil_LHM root. Your other skins stay separate.
+If using the development copy under Star Citizen Rainmeter, unload
+those duplicate displays in Manage before opening the standalone set.
+Use the new top-level Anvil_LHM folder for all steps below.
+
+Right-click a display and choose Anvil setup or Open guide to return.
+Drag a bezel to move it. Enable Snap to edges in Manage Rainmeter
+and drag the top edge of Left or Right up to the bottom of Chrono.
+The visible frame now marks the snap boundary. Set Zoom in Manage Rainmeter to resize.
+Left and Right use matching dimensions at the same zoom. The first
+load places the main panels across the primary work area. Use a
+smaller zoom on compact displays if you need extra space.
+
+
+02    ENABLE CPU TEMPERATURE
+
+CPU load and CPU temperature are different readings. Load works without
+the optional driver. The GPU may also report temperature without it.
+
+1. If you already installed PawnIO and the temperature works, skip setup.
+   Otherwise choose PAWNIO SETUP in the setup panel, or right-click Left
+   and choose PawnIO setup. This opens the included signed, unmodified
+   PawnIO 2.2.0 installer. Use the official signed edition. Approve the
+   Windows installation prompt only if you trust the driver. Follow any
+   restart instructions. Official download and information
+   https://pawnio.eu/
+2. Load Left. If CPU temperature is missing, click the amber START CPU
+   beneath the ship, or right-click Left and choose Start CPU reader.
+3. Windows may ask to run AnvilCPU.exe as administrator. This is the
+   custom, unsigned CPU reader included in this package. Verify the
+   file name and location before approving. Keep Rainmeter itself
+   running normally. Allow a few seconds for the temperature to appear.
+4. After restarting Rainmeter or unloading Left,
+   you may need to click START CPU again. The readers stop about 25
+   seconds after the Left panel closes.
+
+If the number remains missing, confirm PawnIO is installed, unload
+Left, wait 30 seconds and reload it. Try START CPU
+again. Sensor availability varies with your hardware and Windows
+policies. Leave the reading unavailable if access is blocked. Do not
+disable security protections. Other displays continue to work.
+
+The local readers use LibreHardwareMonitorLib 0.9.6 directly. No
+separate Libre Hardware Monitor window, web server, HWiNFO license,
+registry sensor numbers or recurring paid subscription is needed.
+
+
+03    CONTROLS
+
+LEFT    Ship and system status
+  Left bezel F1   Restart Windows after confirmation
+  Left bezel F2   Shut down Windows after confirmation
+  Left bezel F3   Show or hide desktop icons
+  Left bezel F4   Show desktop
+  Hover over the keys for labels. Save work before confirming power
+  commands. CANCEL dismisses the prompt.
+  Click a connected drive's readout to open it in Explorer.
+  USED is occupied storage. ACTIVE is current disk activity.
+  The artwork has fixed C, D and E labels. Missing volumes show OFFLINE.
+  If ACTIVE stays at zero during file transfers, check whether Windows
+  exposes the LogicalDisk performance counters. USED is independent.
+
+CHRONO    Local clock, calendar date and network activity
+  The thin bar tracks seconds. Download and upload have separate
+  graphs with automatic scales. The text changes units as traffic
+  changes. These rates measure actual activity, not plan speed.
+
+RIGHT    App, website and audio controls
+  01  JoyToKey           02  RSI Launcher       03  YouTube
+  04  RSI website        05  OBS Studio         06  Task Manager
+  07  Unused space       08  RSI Hangar
+  09  Speakers           10  Headphones
+
+  The selected audio output lights green. Hover to see the current
+  output. The switch assumes two enabled playback devices whose names
+  start with Speakers and Headphones. Additional devices can cause
+  Windows to cycle to a different output. If labels differ, open
+  Windows Settings > System > Sound, select each output and rename
+  it if appropriate. Use Windows Sound settings if switching fails.
+
+
+04    CHANGE AN APP OR WEBSITE BUTTON
+
+Right-click the Right MFD and choose Edit buttons. You can also use
+EDIT BUTTONS in setup. This opens @Resources\Buttons.inc in Notepad.
+The default location under your Rainmeter skins folder is
+Anvil_LHM\@Resources\Buttons.inc
+
+1. Find one existing pair numbered 1 through 6 or 8. Replace the two
+   lines together. Keep the same button number and use straight quotes.
+   Short labels of about 12 characters fit best.
+2. To open an application, use its full executable or shortcut path.
+   For example, replace the first pair with
+
+   Button1Label=Notepad
+   Button1Action=["notepad.exe"]
+
+   For an app installed in a directory with spaces, use this pattern
+
+   Button5Label=OBS Studio
+   Button5Action=["C:\Program Files\obs-studio\bin\64bit\obs64.exe"]
+
+   Use File Explorer's Copy as path on your own executable or .lnk.
+   Include only one set of quotes around the path inside the brackets.
+3. To open a website in the default browser, use a complete URL
+
+   Button3Label=Rainmeter
+   Button3Action=["https://www.rainmeter.net/"]
+
+4. Save with Ctrl+S. Keep the .inc extension. Right-click the Right
+   MFD and choose Refresh, or select Right.ini in Manage and click
+   Refresh. Test your edited shortcut.
+
+Editing the label alone leaves the action unchanged. Slot 07 has no
+visible button. Adding a line for 07 will not create one. Buttons 09
+and 10 are managed by the audio controls. To restore the original
+shortcuts, copy the contents of Buttons.defaults.txt into Buttons.inc,
+save and refresh Right.
+
+The desktop applications are optional and must be installed separately
+if you keep their shortcuts. Check the paths on your machine.
+  JoyToKey       https://joytokey.net/en/
+  RSI Launcher   https://robertsspaceindustries.com/download
+  OBS Studio     https://obsproject.com/download
+  Task Manager   Included in Windows
+
+
+05    UPDATES AND REMOVAL
+
+Back up Buttons.inc before updating. Unload all Anvil_LHM panels and
+wait 30 seconds so the readers release their files. Install the updated
+package, then restore any custom button pairs and refresh Right.
+
+To remove the suite, unload its panels and wait 30 seconds. Open the
+Rainmeter skins folder and remove only the standalone Anvil_LHM folder.
+PawnIO is a separate system driver. If no other application uses it,
+you can uninstall it separately through Windows Installed apps.
+
+The skin includes executable code. Install only copies you trust.
+The C# helper sources, build commands and dependency notices are in
+@Resources. Build.cmd is for developers and is not an installation step.
+For diagnostics use Rainmeter's log and @Resources\Monitor\sample.txt.
+The latter contains local readings and is created only at runtime.
