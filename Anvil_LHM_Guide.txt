@@ -1,4 +1,4 @@
-ANVIL LHM    /    1.0.1                                      RekkitC15
+ANVIL LHM    /    2.0.0                                      RekkitC15
 F7C-M MK II    //    Rainmeter multi-function displays
 ======================================================================
 
@@ -9,7 +9,7 @@ or newer. Install Rainmeter first from https://www.rainmeter.net/
 The included helpers use Windows .NET Framework 4.7.2 or newer.
 If needed, get 4.8 at https://dotnet.microsoft.com/download/dotnet-framework
 
-1. Double-click Anvil_LHM_1.0.1.rmskin. Review the package, leave the
+1. Double-click Anvil_LHM_2.0.0.rmskin. Review the package, leave the
    option to load included skins selected, and click Install.
 2. In ANVIL // MFD SETUP, choose LOAD DISPLAYS. This opens Left,
    Chrono and Right. Left starts the bundled local sensor reader.
@@ -99,7 +99,67 @@ RIGHT    App, website and audio controls
   it if appropriate. Use Windows Sound settings if switching fails.
 
 
-04    CHANGE AN APP OR WEBSITE BUTTON
+04    USING THE PAGES
+
+LEFT MFD    /    Five system pages
+
+Click F1 through F5 on the RIGHT edge of the Left MFD, top to bottom,
+or click the matching tab across the top. The active key and tab glow
+green. These are on-screen controls. The yellow and red keys on the
+opposite edge are Windows power controls, not page selectors.
+
+- F1  System. Return to the ship overview, CPU and GPU readings, RAM,
+  disk activity and transfer speeds. Use START CPU if needed.
+- F2  Storage. Check capacity, used space, free space and activity for
+  detected drives, plus RAM usage. Click a drive to open it in Explorer.
+  USED is how full a drive is. BUSY is how active it is right now.
+- F3  Thermals. Read current, minimum and maximum temperatures in Celsius.
+  Hover over a row for the sensor and hardware names. ENABLE MORE SENSORS
+  requests administrator access for AnvilPages.exe. Available CPU, GPU,
+  motherboard, memory and drive sensors depend on your hardware.
+- F4  Network. Check processes, IDs and TCP connections. ENABLE APP RATES
+  requests administrator access for live receive and send rates. If only
+  connections are available, use RESOURCE MONITOR for more detail.
+- F5  Recent. Browse files recorded by Windows Recent Items. Click a row
+  to select the file in Explorer without opening it. The list can be
+  empty if Windows history is disabled. It is not a full activity log.
+
+Use the mouse wheel over a list or the lower-right arrows for more rows.
+Return to System when finished. Extended monitoring is optional. Only
+approve the unsigned helper if you trust it. The page reader writes local
+status data to %TEMP%\AnvilLeftViews. It is not included in this release.
+
+RIGHT MFD    /    Nine shortcut pages
+
+Click the nine bottom bezel buttons from left to right. Hover to see a
+page name. The small green light marks the selected page. Click the
+leftmost button to return to Main. The selection survives refresh.
+
+- 1  Main. Launch shortcuts or select Speakers and Headphones using
+  buttons 09 and 10. Right-click the display and choose Edit buttons
+  to customize Main. See the button examples below.
+- 2  Apps. Steam, Discord, Firefox, File Explorer, ChatGPT, Gemini,
+  Fantasy Grounds and OneNote. ChatGPT and Gemini open in a browser.
+  Check local app paths if an installed program does not open.
+- 3 to 9  Custom pages. These start blank. Each page from 2 through 9
+  has four columns and five rows. Slots run from 1 at the top left to
+  20 at the bottom right. Empty actions hide their buttons.
+
+To add two shortcuts, right-click Right and select Edit pages 2-9.
+In Right\PageButtons.inc, find and REPLACE the existing pairs for
+page 3, slots 1 and 2. Keep the [Variables] heading.
+
+    Page3Button1Label=Notepad
+    Page3Button1Action=["notepad.exe"]
+    Page3Button2Label=Rainmeter
+    Page3Button2Action=["https://www.rainmeter.net/"]
+
+Save, right-click Right, choose Refresh skin and press the third bottom
+button. Clear the value after Action= to hide a slot again. Only use
+actions you trust. To update safely, back up both Buttons.inc and
+PageButtons.inc outside the skin folder before installing a new version.
+
+04A   CHANGE A MAIN APP OR WEBSITE BUTTON
 
 Right-click the Right MFD and choose Edit buttons. You can also use
 EDIT BUTTONS in setup. This opens @Resources\Buttons.inc in Notepad.
@@ -147,7 +207,7 @@ if you keep their shortcuts. Check the paths on your machine.
 
 05    UPDATES AND REMOVAL
 
-Back up Buttons.inc before updating. Unload all Anvil_LHM panels and
+Back up Buttons.inc and PageButtons.inc before updating. Unload all Anvil_LHM panels and
 wait 30 seconds so the readers release their files. Install the updated
 package, then restore any custom button pairs and refresh Right.
 
@@ -161,3 +221,4 @@ The C# helper sources, build commands and dependency notices are in
 @Resources. Build.cmd is for developers and is not an installation step.
 For diagnostics use Rainmeter's log and @Resources\Monitor\sample.txt.
 The latter contains local readings and is created only at runtime.
+
