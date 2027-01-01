@@ -1,0 +1,9 @@
+[ClockArtwork]
+Meter=Image
+ImageName=#ThemeArt#GATAC_TIME_DATE_NETWORK_MFD.png
+X=0
+Y=0
+W=(1988*#Scale#)
+H=(1116*#Scale#)
+AntiAlias=1
+DynamicVariables=1

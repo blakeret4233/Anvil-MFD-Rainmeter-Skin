@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Drake\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=255,183,72
+ThemeReadout=255,228,185
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=255,183,72
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=37,28,13
+ThemeBorder=135,97,38
+ThemeHover=255,183,72
+ThemeClock=255,183,72
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=255,183,72
+ThemeUpload=255,179,96
+ThemeKeyGlow=255,183,72
+ThemeKeyEdge=255,228,185
+ThemeKeyText=0,0,0

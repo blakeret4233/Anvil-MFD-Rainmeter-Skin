@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Anvil\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=99,242,209
+ThemeReadout=218,244,245
+ThemeMuted=145,192,196
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=65,255,159
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=10,36,44
+ThemeBorder=52,130,126
+ThemeHover=92,246,208
+ThemeClock=116,224,248
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=88,238,205
+ThemeUpload=255,179,96
+ThemeKeyGlow=255,196,84
+ThemeKeyEdge=255,219,136
+ThemeKeyText=0,0,0

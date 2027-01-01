@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Banu\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=83,238,232
+ThemeReadout=190,248,246
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=83,238,232
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=15,35,34
+ThemeBorder=44,126,123
+ThemeHover=83,238,232
+ThemeClock=83,238,232
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=83,238,232
+ThemeUpload=255,179,96
+ThemeKeyGlow=83,238,232
+ThemeKeyEdge=190,248,246
+ThemeKeyText=0,0,0

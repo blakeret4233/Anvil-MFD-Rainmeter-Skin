@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Gatac\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=159,246,216
+ThemeReadout=218,251,240
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=159,246,216
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=25,36,32
+ThemeBorder=84,130,114
+ThemeHover=159,246,216
+ThemeClock=159,246,216
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=159,246,216
+ThemeUpload=255,179,96
+ThemeKeyGlow=159,246,216
+ThemeKeyEdge=218,251,240
+ThemeKeyText=0,0,0

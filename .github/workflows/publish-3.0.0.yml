@@ -1,0 +1,24 @@
+name: Publish Anvil MFD 3.0.0
+on:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/publish-3.0.0.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package and verify all entries
+        shell: pwsh
+        run: ./Package.ps1
+      - name: Publish installer, source, checksums and guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sed '/^## 2\./,$d; /^# Anvil/,$d' CHANGELOG.md | head -n 11 > "$RUNNER_TEMP/notes.md"
+          gh release create v3.0.0 dist/* --target "$GITHUB_SHA" --title "Anvil MFD Rainmeter Skin 3.0.0" --notes-file "$RUNNER_TEMP/notes.md" --latest
+

@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\AEGIS\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=146,204,255
+ThemeReadout=205,234,255
+ThemeMuted=160,192,221
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=146,204,255
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=12,33,56
+ThemeBorder=75,131,175
+ThemeHover=146,204,255
+ThemeClock=146,204,255
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=146,204,255
+ThemeUpload=255,179,96
+ThemeKeyGlow=146,204,255
+ThemeKeyEdge=205,234,255
+ThemeKeyText=0,0,0

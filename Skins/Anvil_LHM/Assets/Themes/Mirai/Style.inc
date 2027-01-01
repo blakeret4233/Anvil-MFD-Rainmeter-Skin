@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Mirai\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=80,203,255
+ThemeReadout=188,235,255
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=80,203,255
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=14,30,37
+ThemeBorder=42,108,135
+ThemeHover=80,203,255
+ThemeClock=80,203,255
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=80,203,255
+ThemeUpload=255,179,96
+ThemeKeyGlow=80,203,255
+ThemeKeyEdge=188,235,255
+ThemeKeyText=0,0,0

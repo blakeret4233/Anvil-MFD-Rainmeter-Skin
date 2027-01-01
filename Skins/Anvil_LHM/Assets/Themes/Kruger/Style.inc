@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Kruger\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=130,246,207
+ThemeReadout=207,251,237
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=130,246,207
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=21,36,31
+ThemeBorder=69,130,110
+ThemeHover=130,246,207
+ThemeClock=130,246,207
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=130,246,207
+ThemeUpload=255,179,96
+ThemeKeyGlow=130,246,207
+ThemeKeyEdge=207,251,237
+ThemeKeyText=0,0,0

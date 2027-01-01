@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Aopoa\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=206,152,255
+ThemeReadout=236,216,255
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=206,152,255
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=31,24,37
+ThemeBorder=109,81,135
+ThemeHover=206,152,255
+ThemeClock=206,152,255
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=206,152,255
+ThemeUpload=255,179,96
+ThemeKeyGlow=206,152,255
+ThemeKeyEdge=236,216,255
+ThemeKeyText=0,0,0

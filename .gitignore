@@ -1,0 +1,8 @@
+/dist/
+**/*.lock
+**/*.tmp
+**/Monitor/sample.txt
+**/Monitor/hardware-active.txt
+**/Monitor/error.txt
+**/Monitor/test.txt
+**/Monitor/active.txt

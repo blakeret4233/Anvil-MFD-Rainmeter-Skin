@@ -1,0 +1,9 @@
+[MainArtwork]
+Meter=Image
+ImageName=#ThemeArt#AOPOA_RIGHT_MFD.png
+X=0
+Y=0
+W=(1846*#Scale#)
+H=(1343*#Scale#)
+AntiAlias=1
+DynamicVariables=1

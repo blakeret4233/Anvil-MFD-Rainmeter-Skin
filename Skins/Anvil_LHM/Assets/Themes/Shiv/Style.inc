@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Shiv\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=213,246,64
+ThemeReadout=239,251,182
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=213,246,64
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=32,36,12
+ThemeBorder=113,130,34
+ThemeHover=213,246,64
+ThemeClock=213,246,64
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=213,246,64
+ThemeUpload=255,179,96
+ThemeKeyGlow=213,246,64
+ThemeKeyEdge=239,251,182
+ThemeKeyText=0,0,0

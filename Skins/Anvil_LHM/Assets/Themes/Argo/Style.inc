@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Argo\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=255,150,44
+ThemeReadout=255,215,175
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=255,150,44
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=37,24,10
+ThemeBorder=135,80,23
+ThemeHover=255,150,44
+ThemeClock=255,150,44
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=255,150,44
+ThemeUpload=255,179,96
+ThemeKeyGlow=255,150,44
+ThemeKeyEdge=255,215,175
+ThemeKeyText=0,0,0

@@ -1,0 +1,23 @@
+[Variables]
+ThemeArt=#CURRENTPATH#..\Assets\Esperia\
+ThemeFont=Consolas
+ThemeKeyFont=Segoe UI
+ThemeAccent=80,245,248
+ThemeReadout=188,251,252
+ThemeMuted=155,203,222
+ThemeWarning=255,183,86
+ThemeCritical=255,91,85
+ThemeActive=80,245,248
+ThemeEdge=178,255,211
+ThemeInk=0,32,25
+ThemeButton=14,36,36
+ThemeBorder=42,130,131
+ThemeHover=80,245,248
+ThemeClock=80,245,248
+ThemePaper=225,245,248
+ThemeDim=147,184,198
+ThemeDownload=80,245,248
+ThemeUpload=255,179,96
+ThemeKeyGlow=80,245,248
+ThemeKeyEdge=188,251,252
+ThemeKeyText=0,0,0

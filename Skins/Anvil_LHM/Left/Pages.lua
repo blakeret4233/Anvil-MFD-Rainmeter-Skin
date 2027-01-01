@@ -1,4 +1,3 @@
-local thermalLabels={}
 local order,orderPath
 local function loadOrder()
  order={}
@@ -46,6 +45,8 @@ function RowHint(i,enter)
  updateHint()
  SKIN:Bang('!Redraw')
 end
+local critical
+local limits={}
 local mint='99,242,209'
 local white='218,244,245'
 local dim='145,192,196'
@@ -112,7 +113,7 @@ local function read()
   if total>0 then
    local used=math.min(total,math.max(0,memory:GetValue()))
    local function gb(bytes) return string.format('%.1f GB',bytes/1073741824) end
-   list[#list+1]={'System RAM:',gb(total),gb(used),gb(total-used),string.format('%.1f%%',100*used/total),'','RAM'}
+   list[#list+1]={'System RAM',gb(total),gb(used),gb(total-used),string.format('%.1f%%',100*used/total),'','RAM'}
   end
  end
  if page==3 then sortThermals(list) end
@@ -164,14 +165,21 @@ local function render()
      vals={r[1],r[2],r[3],r[4]};colors={mint,white,white,mint}
     else
      local busy=r[6]
-     if busy=='--' and r[7]:match('^[CDE]:$') then busy=math.floor(value('MeasureActivityDrive'..r[7]:sub(1,1)..'Whole'))..'%' end
+     if busy=='--' then
+      for slot=1,3 do
+       if r[7]==SKIN:GetVariable('Drive'..slot) then
+        busy=math.floor(value('MeasureActivitySlot'..slot..'Whole'))..'%'
+        break
+       end
+      end
+     end
      vals={'', '',r[5]..' USED',r[7]=='RAM' and '' or busy..' BUSY'};colors={dim,dim,dim,amber}
     end
     tip=r[1]
    elseif page==3 then
     local temp=tonumber(r[4]) or 0
-    vals={r[1]..'  /  '..(thermalLabels[r.key] or r[2]),r[4],r[5],r[6]}
-    colors={white,temp>=85 and '255,91,85' or temp>=70 and amber or mint,dim,white}
+    vals={r[1]..'  /  '..r[2],r[4],r[5],r[6]}
+    colors={white,temp>=limits.critical and critical or temp>=(limits[r[1]] or 70) and amber or mint,dim,white}
     tip=r[2]..'   /   '..r[3]
    elseif page==4 then
     vals={r[1]..'  /  '..r[2],r[3],r[4],r[5]}
@@ -189,14 +197,22 @@ local function render()
  for i=1,5 do
   local r=rows[offset+i]
   local percent=page==2 and r and tonumber(r[5]:match('[%d.]+')) or 0
-  set('DriveBar'..i,'Shape2','Rectangle 0,0,('..(5.96*percent)..'*#Scale#),(10*#Scale#),2 | StrokeWidth 0 | Fill Color '..(percent>90 and amber or mint))
+  set('DriveBar'..i,'Shape2','Rectangle 0,0,('..(5.96*percent*(tonumber(SKIN:GetVariable('TableWide')) or 1))..'*#Scale#),(10*#Scale#),2 | StrokeWidth 0 | Fill Color '..(percent>90 and amber or mint))
   set('DriveBar'..i,'Hidden',page==2 and r and '0' or '1')
  end
 end
 function Initialize()
+ limits.CPU=tonumber(SKIN:GetVariable('CpuWarn')) or 70
+ limits.GPU=tonumber(SKIN:GetVariable('GpuWarn')) or 68
+ limits.critical=tonumber(SKIN:GetVariable('HeatCritical')) or 85
+ mint=SKIN:GetVariable('ThemeAccent',mint)
+ white=SKIN:GetVariable('ThemeReadout',white)
+ dim=SKIN:GetVariable('ThemeMuted',dim)
+ amber=SKIN:GetVariable('ThemeWarning',amber)
+ critical=SKIN:GetVariable('ThemeCritical','255,91,85')
  orderPath=SKIN:GetVariable('CURRENTPATH')..'ThermalOrder.txt'
  loadOrder()
- root=SKIN:GetVariable('CURRENTPATH')..'..\\@Resources\\Monitor\\'
+ root=SKIN:GetVariable('CURRENTPATH')..'..\\Assets\\Monitor\\'
  exe=root..'AnvilPages.exe'
  tmp=os.getenv('TEMP')..'\\AnvilLeftViews\\'
  page=tonumber(SKIN:GetVariable('MfdPage')) or 1
@@ -207,6 +223,8 @@ function Update()
  return page
 end
 function Go(p)
+ SKIN:Bang('!CommandMeasure','MfdSettings','Close()')
+ SKIN:Bang('!CommandMeasure','ThemeSwitch','Close()')
  if p~=page then
   if page==1 then lastStart=0 end
   hoverRow=nil; updateHint(); SKIN:Bang('!HideMeterGroup','FixedHints')
