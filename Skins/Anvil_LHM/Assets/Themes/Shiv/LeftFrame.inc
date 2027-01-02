@@ -28,7 +28,7 @@ Y=(523*#Scale#)
 W=(290*#Scale#)
 H=(290*#Scale#)
 AntiAlias=1
-Hidden=((#MfdPage# <> 1) || (#ShipVisible# = 0))
+Hidden=((#MfdPage# <> 1) || (#ShipVisible# = 0) || (#HeatAlarm# = 1))
 DynamicVariables=1
 
 [DriveMask0]

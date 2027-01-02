@@ -1,147 +1,764 @@
-[PageLamp]
+[BezelMask1]
 Meter=Shape
-X=(Round((491+133.25*(#MfdPage#-1))*#ScaleX#)-#InsetX#-Round(24*#ScaleX#))
-Y=(Round(1355*#ScaleY#)-#InsetY#-Round(24*#ScaleY#))
+X=(92*#Scale#)
+Y=(381*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 1)
 DynamicVariables=1
+
+[BezelLit1]
+Meter=String
+X=(144*#Scale#)
+Y=(426*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
 AntiAlias=1
-Shape=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(23*#ScaleX#),(23*#ScaleY#) | Fill Color 0,255,91,13 | StrokeWidth 0
-Shape2=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(19*#ScaleX#),(19*#ScaleY#) | Fill Color 0,255,90,20 | StrokeWidth 0
-Shape3=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(15*#ScaleX#),(15*#ScaleY#) | Fill Color 10,255,87,39 | StrokeWidth 0
-Shape4=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(11*#ScaleX#),(11*#ScaleY#) | Fill Color 22,255,92,85 | StrokeWidth 0
-Shape5=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(8*#ScaleX#),(8*#ScaleY#) | Fill Color 59,255,97,255 | StrokeWidth 0
-Shape6=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(5.6*#ScaleX#),(5.6*#ScaleY#) | Fill Color 144,255,158,255 | StrokeWidth 0
-Shape7=Ellipse (Round(24*#ScaleX#)),(Round(24*#ScaleY#)),(3*#ScaleX#),(3*#ScaleY#) | Fill Color 212,255,212,255 | StrokeWidth 0
+Text=F1
+Hidden=(#MfdPage# <> 1)
+DynamicVariables=1
+FontWeight=700
 
-[PageKeyStyle]
-Y=(1334*#ScaleY#-#InsetY#)
-W=(80*#ScaleX#)
-H=(68*#ScaleY#)
+[BezelKey1]
+Meter=Image
 SolidColor=0,0,0,1
+X=(85*#Scale#)
+Y=(374*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
 MouseActionCursor=1
-
-[PageKey1]
-Meter=Image
-MeterStyle=PageKeyStyle
-X=(451*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip1][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip1][!Redraw]
 LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(1)"]
+MouseOverAction=[!ShowMeter BezelTip1][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip1][!Redraw]
 
-[PageKey2]
-Meter=Image
-MeterStyle=PageKeyStyle
-X=(584*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip2][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip2][!Redraw]
-LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(2)"]
 
-[PageKey3]
-Meter=Image
-MeterStyle=PageKeyStyle
-X=(717*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip3][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip3][!Redraw]
-LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(3)"]
+[BezelTip1]
+Meter=String
+X=(144*#Scale#)
+Y=(374*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 01
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
 
-[PageKey4]
-Meter=Image
-MeterStyle=PageKeyStyle
-X=(851*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip4][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip4][!Redraw]
-LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(4)"]
+[BezelMask6]
+Meter=Shape
+X=(468*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 6)
+DynamicVariables=1
 
-[PageKey5]
-Meter=Image
-MeterStyle=PageKeyStyle
-X=(984*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip5][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip5][!Redraw]
-LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(5)"]
+[BezelLit6]
+Meter=String
+X=(530*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F6
+Hidden=(#MfdPage# <> 6)
+DynamicVariables=1
+FontWeight=700
 
-[PageKey6]
+[BezelKey6]
 Meter=Image
-MeterStyle=PageKeyStyle
-X=(1117*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip6][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip6][!Redraw]
+SolidColor=0,0,0,1
+X=(462*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(6)"]
+MouseOverAction=[!ShowMeter BezelTip6][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip6][!Redraw]
 
-[PageKey7]
+
+[BezelTip6]
+Meter=String
+X=(530*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 06
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask11]
+Meter=Shape
+X=(1655*#Scale#)
+Y=(381*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 11)
+DynamicVariables=1
+
+[BezelLit11]
+Meter=String
+X=(1706*#Scale#)
+Y=(426*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F11
+Hidden=(#MfdPage# <> 11)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey11]
 Meter=Image
-MeterStyle=PageKeyStyle
-X=(1251*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip7][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip7][!Redraw]
+SolidColor=0,0,0,1
+X=(1648*#Scale#)
+Y=(374*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(11)"]
+MouseOverAction=[!ShowMeter BezelTip11][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip11][!Redraw]
+
+
+[BezelTip11]
+Meter=String
+X=(1706*#Scale#)
+Y=(374*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 11
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask2]
+Meter=Shape
+X=(92*#Scale#)
+Y=(515*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 2)
+DynamicVariables=1
+
+[BezelLit2]
+Meter=String
+X=(144*#Scale#)
+Y=(561*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F2
+Hidden=(#MfdPage# <> 2)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey2]
+Meter=Image
+SolidColor=0,0,0,1
+X=(85*#Scale#)
+Y=(509*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(2)"]
+MouseOverAction=[!ShowMeter BezelTip2][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip2][!Redraw]
+
+
+[BezelTip2]
+Meter=String
+X=(144*#Scale#)
+Y=(509*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 02
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask7]
+Meter=Shape
+X=(667*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 7)
+DynamicVariables=1
+
+[BezelLit7]
+Meter=String
+X=(728*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F7
+Hidden=(#MfdPage# <> 7)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey7]
+Meter=Image
+SolidColor=0,0,0,1
+X=(660*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(7)"]
+MouseOverAction=[!ShowMeter BezelTip7][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip7][!Redraw]
 
-[PageKey8]
+
+[BezelTip7]
+Meter=String
+X=(728*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 07
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask12]
+Meter=Shape
+X=(1655*#Scale#)
+Y=(515*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 12)
+DynamicVariables=1
+
+[BezelLit12]
+Meter=String
+X=(1706*#Scale#)
+Y=(561*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F12
+Hidden=(#MfdPage# <> 12)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey12]
 Meter=Image
-MeterStyle=PageKeyStyle
-X=(1384*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip8][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip8][!Redraw]
+SolidColor=0,0,0,1
+X=(1648*#Scale#)
+Y=(509*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(12)"]
+MouseOverAction=[!ShowMeter BezelTip12][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip12][!Redraw]
+
+
+[BezelTip12]
+Meter=String
+X=(1706*#Scale#)
+Y=(509*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 12
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask3]
+Meter=Shape
+X=(92*#Scale#)
+Y=(650*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 3)
+DynamicVariables=1
+
+[BezelLit3]
+Meter=String
+X=(144*#Scale#)
+Y=(695*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F3
+Hidden=(#MfdPage# <> 3)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey3]
+Meter=Image
+SolidColor=0,0,0,1
+X=(85*#Scale#)
+Y=(643*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(3)"]
+MouseOverAction=[!ShowMeter BezelTip3][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip3][!Redraw]
+
+
+[BezelTip3]
+Meter=String
+X=(144*#Scale#)
+Y=(643*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 03
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask8]
+Meter=Shape
+X=(861*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 8)
+DynamicVariables=1
+
+[BezelLit8]
+Meter=String
+X=(923*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F8
+Hidden=(#MfdPage# <> 8)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey8]
+Meter=Image
+SolidColor=0,0,0,1
+X=(855*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(8)"]
+MouseOverAction=[!ShowMeter BezelTip8][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip8][!Redraw]
 
-[PageKey9]
+
+[BezelTip8]
+Meter=String
+X=(923*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 08
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask13]
+Meter=Shape
+X=(1655*#Scale#)
+Y=(650*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 13)
+DynamicVariables=1
+
+[BezelLit13]
+Meter=String
+X=(1706*#Scale#)
+Y=(695*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F13
+Hidden=(#MfdPage# <> 13)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey13]
 Meter=Image
-MeterStyle=PageKeyStyle
-X=(1517*#ScaleX#-#InsetX#)
-MouseOverAction=[!HideMeterGroup PageTips][!ShowMeter PageTip9][!Redraw]
-MouseLeaveAction=[!HideMeter PageTip9][!Redraw]
+SolidColor=0,0,0,1
+X=(1648*#Scale#)
+Y=(643*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(13)"]
+MouseOverAction=[!ShowMeter BezelTip13][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip13][!Redraw]
+
+
+[BezelTip13]
+Meter=String
+X=(1706*#Scale#)
+Y=(643*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 13
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask4]
+Meter=Shape
+X=(92*#Scale#)
+Y=(784*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 4)
+DynamicVariables=1
+
+[BezelLit4]
+Meter=String
+X=(144*#Scale#)
+Y=(829*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F4
+Hidden=(#MfdPage# <> 4)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey4]
+Meter=Image
+SolidColor=0,0,0,1
+X=(85*#Scale#)
+Y=(777*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(4)"]
+MouseOverAction=[!ShowMeter BezelTip4][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip4][!Redraw]
+
+
+[BezelTip4]
+Meter=String
+X=(144*#Scale#)
+Y=(777*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 04
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask9]
+Meter=Shape
+X=(1060*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 9)
+DynamicVariables=1
+
+[BezelLit9]
+Meter=String
+X=(1121*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F9
+Hidden=(#MfdPage# <> 9)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey9]
+Meter=Image
+SolidColor=0,0,0,1
+X=(1053*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(9)"]
+MouseOverAction=[!ShowMeter BezelTip9][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip9][!Redraw]
 
-; Anchor each popup to the top edge of its bezel key, independent of the cursor.
-[PageTip1]
-Meter=String
-MeterStyle=PageTipStyle
-X=(Round(491*#ScaleX#)-#InsetX#)
-Text="Page 01  //  Main"
 
-[PageTip2]
+[BezelTip9]
 Meter=String
-MeterStyle=PageTipStyle
-X=(Round(624*#ScaleX#)-#InsetX#)
-Text="Page 02  //  Apps"
+X=(1121*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 09
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
 
-[PageTip3]
-Meter=String
-MeterStyle=PageTipStyle
-X=(Round(757*#ScaleX#)-#InsetX#)
-Text="  Page 03  "
+[BezelMask14]
+Meter=Shape
+X=(1655*#Scale#)
+Y=(784*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 14)
+DynamicVariables=1
 
-[PageTip4]
+[BezelLit14]
 Meter=String
-MeterStyle=PageTipStyle
-X=(Round(891*#ScaleX#)-#InsetX#)
-Text="  Page 04  "
+X=(1706*#Scale#)
+Y=(829*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F14
+Hidden=(#MfdPage# <> 14)
+DynamicVariables=1
+FontWeight=700
 
-[PageTip5]
-Meter=String
-MeterStyle=PageTipStyle
-X=(Round(1024*#ScaleX#)-#InsetX#)
-Text="  Page 05  "
+[BezelKey14]
+Meter=Image
+SolidColor=0,0,0,1
+X=(1648*#Scale#)
+Y=(777*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(14)"]
+MouseOverAction=[!ShowMeter BezelTip14][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip14][!Redraw]
 
-[PageTip6]
-Meter=String
-MeterStyle=PageTipStyle
-X=(Round(1157*#ScaleX#)-#InsetX#)
-Text="  Page 06  "
 
-[PageTip7]
+[BezelTip14]
 Meter=String
-MeterStyle=PageTipStyle
-X=(Round(1291*#ScaleX#)-#InsetX#)
-Text="  Page 07  "
+X=(1706*#Scale#)
+Y=(777*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 14
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
 
-[PageTip8]
-Meter=String
-MeterStyle=PageTipStyle
-X=(Round(1424*#ScaleX#)-#InsetX#)
-Text="  Page 08  "
+[BezelMask5]
+Meter=Shape
+X=(92*#Scale#)
+Y=(918*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 5)
+DynamicVariables=1
 
-[PageTip9]
+[BezelLit5]
 Meter=String
-MeterStyle=PageTipStyle
-X=(Round(1557*#ScaleX#)-#InsetX#)
-Text="  Page 09  "
+X=(144*#Scale#)
+Y=(964*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F5
+Hidden=(#MfdPage# <> 5)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey5]
+Meter=Image
+SolidColor=0,0,0,1
+X=(85*#Scale#)
+Y=(912*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(5)"]
+MouseOverAction=[!ShowMeter BezelTip5][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip5][!Redraw]
+
+
+[BezelTip5]
+Meter=String
+X=(144*#Scale#)
+Y=(912*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 05
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask10]
+Meter=Shape
+X=(1258*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 10)
+DynamicVariables=1
+
+[BezelLit10]
+Meter=String
+X=(1320*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F10
+Hidden=(#MfdPage# <> 10)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey10]
+Meter=Image
+SolidColor=0,0,0,1
+X=(1251*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(10)"]
+MouseOverAction=[!ShowMeter BezelTip10][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip10][!Redraw]
+
+
+[BezelTip10]
+Meter=String
+X=(1320*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 10
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BezelMask15]
+Meter=Shape
+X=(1655*#Scale#)
+Y=(918*#Scale#)
+Shape=Rectangle 0,0,(103*#Scale#),(91*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(109*#Scale#),(97*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#MfdPage# <> 15)
+DynamicVariables=1
+
+[BezelLit15]
+Meter=String
+X=(1706*#Scale#)
+Y=(964*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(24*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=F15
+Hidden=(#MfdPage# <> 15)
+DynamicVariables=1
+FontWeight=700
+
+[BezelKey15]
+Meter=Image
+SolidColor=0,0,0,1
+X=(1648*#Scale#)
+Y=(912*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure SlotReader "SelectPage(15)"]
+MouseOverAction=[!ShowMeter BezelTip15][!Redraw]
+MouseLeaveAction=[!HideMeter BezelTip15][!Redraw]
+
+
+[BezelTip15]
+Meter=String
+X=(1706*#Scale#)
+Y=(912*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Page 15
+Group=PageTips
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2

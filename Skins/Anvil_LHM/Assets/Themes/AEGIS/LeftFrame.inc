@@ -23,26 +23,26 @@ Hidden=(#MfdPage# = 1)
 [ShipOverlay]
 Meter=Image
 ImageName=#ThemeArt#Ship.png
-X=(361*#Scale#)
-Y=(450*#Scale#)
-W=(475*#Scale#)
-H=(475*#Scale#)
+X=(456*#Scale#)
+Y=(489*#Scale#)
+W=(325*#Scale#)
+H=(319*#Scale#)
 AntiAlias=1
-Hidden=((#MfdPage# <> 1) || (#ShipVisible# = 0))
+Hidden=((#MfdPage# <> 1) || (#ShipVisible# = 0) || (#HeatAlarm# = 1))
 DynamicVariables=1
 
 [DriveMask0]
 Meter=Shape
-X=(989*#Scale#)
-Y=(378*#Scale#)
-Shape=Rectangle 0,0,(136*#Scale#),(35*#Scale#) | StrokeWidth 0 | Fill Color 2,15,29
+X=(971*#Scale#)
+Y=(384*#Scale#)
+Shape=Rectangle 0,0,(153*#Scale#),(37*#Scale#) | StrokeWidth 0 | Fill Color 1,7,10
 Hidden=(#MfdPage# <> 1)
 DynamicVariables=1
 
 [DriveLabel0]
 Meter=String
-X=(994*#Scale#)
-Y=(396*#Scale#)
+X=(981*#Scale#)
+Y=(403*#Scale#)
 FontFace=#ThemeFont#
 FontSize=(20*#Scale#)
 FontColor=#ThemeReadout#
@@ -54,16 +54,16 @@ DynamicVariables=1
 
 [DriveMask1]
 Meter=Shape
-X=(989*#Scale#)
-Y=(477*#Scale#)
-Shape=Rectangle 0,0,(136*#Scale#),(35*#Scale#) | StrokeWidth 0 | Fill Color 2,15,29
+X=(971*#Scale#)
+Y=(483*#Scale#)
+Shape=Rectangle 0,0,(153*#Scale#),(37*#Scale#) | StrokeWidth 0 | Fill Color 1,7,10
 Hidden=(#MfdPage# <> 1)
 DynamicVariables=1
 
 [DriveLabel1]
 Meter=String
-X=(994*#Scale#)
-Y=(495*#Scale#)
+X=(981*#Scale#)
+Y=(502*#Scale#)
 FontFace=#ThemeFont#
 FontSize=(20*#Scale#)
 FontColor=#ThemeReadout#
@@ -75,16 +75,16 @@ DynamicVariables=1
 
 [DriveMask2]
 Meter=Shape
-X=(989*#Scale#)
-Y=(574*#Scale#)
-Shape=Rectangle 0,0,(136*#Scale#),(35*#Scale#) | StrokeWidth 0 | Fill Color 2,15,29
+X=(971*#Scale#)
+Y=(579*#Scale#)
+Shape=Rectangle 0,0,(153*#Scale#),(37*#Scale#) | StrokeWidth 0 | Fill Color 1,7,10
 Hidden=(#MfdPage# <> 1)
 DynamicVariables=1
 
 [DriveLabel2]
 Meter=String
-X=(994*#Scale#)
-Y=(591*#Scale#)
+X=(981*#Scale#)
+Y=(598*#Scale#)
 FontFace=#ThemeFont#
 FontSize=(20*#Scale#)
 FontColor=#ThemeReadout#

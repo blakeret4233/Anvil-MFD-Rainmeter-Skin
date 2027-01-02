@@ -1,14 +1,14 @@
 # Run in PowerShell 7 from a clean source checkout.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
-$version='3.0.0'
+$version='3.4.0'
 $base="Anvil_LHM_$version"
 $out=Join-Path $PSScriptRoot 'dist'
 New-Item -ItemType Directory -Force $out | Out-Null
 $catalog=Get-Content Skins/Anvil_LHM/Assets/Themes/Catalog.txt
 if ($catalog.Count -ne 17) {throw 'Unexpected theme count'}
 $files=@('RMSKIN.ini')+@(Get-ChildItem Skins -File -Recurse | ForEach-Object {
-  if ($_.Name -match '\.lock$|\.tmp$|^(active|hardware-active|sample|test|error|ThermalOrder)\.txt$') {throw "Runtime file: $_"}
+  if ($_.Name -match '\.lock$|\.tmp$|\.bak$|\.zip$|\.before\d+$|^(active|hardware-active|thermal-active|sample|temperatures|test|error|ThermalOrder|AudioDevices)\.txt$') {throw "Runtime file: $_"}
   [IO.Path]::GetRelativePath($PSScriptRoot,$_.FullName).Replace('\','/')
 })
 function New-ArchiveFile($name,$list,$skin) {
@@ -19,7 +19,7 @@ function New-ArchiveFile($name,$list,$skin) {
     try {
       foreach($item in ($list|Sort-Object -CaseSensitive)) {
         $entry=$zip.CreateEntry($item)
-        $entry.LastWriteTime=[DateTimeOffset]'2026-12-31T00:00:00Z'
+        $entry.LastWriteTime=[DateTimeOffset]'2027-01-02T00:00:00Z'
         $dst=$entry.Open(); $src=[IO.File]::OpenRead((Join-Path $PSScriptRoot $item)); try {$src.CopyTo($dst)} finally {$src.Dispose();$dst.Dispose()}
       }
     } finally { $zip.Dispose() }
@@ -42,12 +42,13 @@ function New-ArchiveFile($name,$list,$skin) {
   } finally { $check.Dispose() }
 }
 New-ArchiveFile "$base.rmskin" $files $true
-$extras=@('README.md','README-FAQ.txt','CHANGELOG.md','ThirdParty.txt','Package.ps1','Examples/Shortcuts.png','Examples/System.png','Examples/Chrono.png')
+$extras=@('README.md','README-FAQ.txt','CHANGELOG.md','ReleaseNotes.md','Anvil_LHM_Guide.txt','ThirdParty.txt','Package.ps1','Examples/Shortcuts.png','Examples/System.png','Examples/Chrono.png')
 New-ArchiveFile ($base+'_Source.zip') ($files+$extras) $false
 Copy-Item README-FAQ.txt -Destination $out -Force
 Get-ChildItem $out -File | Where-Object Name -in @("$base.rmskin",($base+'_Source.zip'),'README-FAQ.txt') | Sort-Object Name | ForEach-Object {
   (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower()+'  '+$_.Name
 } | Set-Content "$out/SHA256SUMS.txt" -Encoding ascii
 Get-Content "$out/SHA256SUMS.txt"
+
 
 

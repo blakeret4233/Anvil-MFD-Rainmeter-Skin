@@ -1,11 +1,14 @@
 [Readout11]
 Meter=String
-X=(430*#ScaleX#-#InsetX#)
+X=(#GridLeft#*#ScaleX#-#InsetX#)
 Y=(#RReadout12Y#*#ScaleY#-#InsetY#)
 FontFace=#ThemeFont#
-FontSize=(32*#Scale#)
+FontSize=(#TitleSize#*#Scale#)
 FontColor=#ThemeAccent#
 StringAlign=LeftCenter
 AntiAlias=1
 DynamicVariables=1
-Text=MFD  //  PAGE #PageNumber#
+W=((798-#GridLeft#)*#ScaleX#)
+ClipString=1
+Hidden=#Editing#
+Text=#PageHeading#

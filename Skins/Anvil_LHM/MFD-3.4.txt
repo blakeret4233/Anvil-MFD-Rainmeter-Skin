@@ -1,0 +1,86 @@
+ANVIL MFD 3.4  /  RIGHT MFD GUIDE
+
+Choose LOCAL or SHARED and a page before you edit. Click EDIT.
+Click an existing button or + ADD to open the editor. Save, then DONE.
+Right-click also opens an editable shortcut. Existing assignments stay
+in place until you change them. See MFD-3.3.txt for earlier features.
+
+Rearrange
+Drag a filled button in EDIT. MOVE fills a free space. SWAP exchanges
+two shortcuts. Release in a gap or outside the grid to cancel. A drop
+saves immediately. Drag back to undo. The two reserved playback keys
+on the audio page are locked. Wide sliders move by their first slot.
+The position dropdown is still available in the button editor.
+
+Icons
+Choose PNG, Auto or No icon. Pick Small, Standard or Large. Size applies
+to shortcut icons, not slider artwork or the dedicated audio keys.
+Only use this version or newer to restore backups with icon sizes.
+
+Page folder
+Choose a different existing page as the destination. Its grid is shared
+with the matching bezel key. Click the folder, then click BACK at the
+upper left to return. Selecting a bezel page, changing profiles or
+reloading the panel clears the navigation path. Edit the destination
+page normally to change the folder contents.
+
+Multi-launch
+Use Add files or enter 2 to 8 targets, one per line. Use local paths,
+shortcuts or full http/https addresses. One click opens them all.
+There are no delays or command-line arguments. Test targets separately
+first. Use only trusted shortcuts and backups.
+
+Application volume mixer
+Opens a window for audio sessions on the current default output. Start
+playback, then click Refresh to discover new sessions. Multiple sessions
+can belong to one app. If Windows restricts access, click Open Windows
+Volume Mixer. This does not request administrator access.
+
+Microphone level slider
+Opens a separate slider for the default Windows recording device.
+Level changes keep the mute state. Use Microphone mute to toggle mute.
+The window checks for changes to the default device. No audio is recorded.
+
+MFD TOOLS  /  3.4.0
+
+Right-click Left or Right and choose MFD Tools and layouts. On Chrono,
+click the time or right-click and choose Chrono tools. All three menus
+also offer MFD setup wizard and MFD updates.
+
+Layouts
+Load all three panels first. Position them, set their sizes in DISPLAY
+and choose themes using F5 on the Left MFD. Enter a name and choose
+Save current. Select a preset to review it, then Apply. Undo returns
+to the previous layout. Match your monitor arrangement before applying.
+Changes reload the panels. Unsaved event history clears on reload.
+Presets leave button assignments, audio, alerts and tuning alone.
+
+Chrono
+Start, pause or reset the stopwatch. Set a countdown in hours, minutes
+and seconds before pressing Start. Reset returns it to five minutes.
+Set alarm schedules one alert at the next local occurrence of the time.
+The two world clocks use Windows time zones. Selections are saved.
+Minimize Tools to keep timers running. They do not wake a sleeping PC
+and do not survive closing Tools, signing out or restarting Windows.
+
+Updates
+Check now compares this version with the latest stable GitHub release.
+Only newer stable releases trigger alerts. Open Releases lets
+you check manually and download updates. Back up before updating.
+Daily checks are off by default. If selected, the Left MFD checks on
+load and hourly while running. Successful checks are cached for 24 hours.
+Failures retry on the next scheduled check. Check now always requests
+the latest release. The Updates tab shows the last successful check. The
+checker never installs software. Offline checks may fail silently.
+
+Setup
+The five steps cover loading panels, checking hardware readings,
+assigning playback devices, personalization and backups. Optional
+hardware readers can prompt for Windows administrator approval.
+Setup does not install drivers or change permissions automatically.
+
+Local files
+The Tools folder under %LOCALAPPDATA%\AnvilMFD contains named layouts,
+Undo, clock choices and update preferences. These are separate from
+the settings and button backup. Copy this folder too if migrating.
+

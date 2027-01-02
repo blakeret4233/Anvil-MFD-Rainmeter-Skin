@@ -1,10 +1,10 @@
 [LeftF1Restart]
 Meter=Image
 SolidColor=0,0,0,1
-X=(58*#Scale#)
-Y=(355*#Scale#)
-W=(117*#Scale#)
-H=(126*#Scale#)
+X=(91*#Scale#)
+Y=(368*#Scale#)
+W=(133*#Scale#)
+H=(111*#Scale#)
 MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure MfdSettings "Close()"][!CommandMeasure ThemeSwitch "Close()"][!HideMeterGroup PowerConfirm][!ShowMeterGroup AskRestart][!Redraw]
 MouseOverAction=[!ShowMeter LitF1][!Redraw]
@@ -13,8 +13,8 @@ MouseLeaveAction=[!HideMeter LitF1][!Redraw]
 
 [LitF1]
 Meter=String
-X=(117*#Scale#)
-Y=(355*#Scale#-4)
+X=(157*#Scale#)
+Y=(368*#Scale#-4)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
 FontSize=(21*#Scale#)
@@ -29,10 +29,10 @@ Padding=5,2,5,2
 [LeftF2Shutdown]
 Meter=Image
 SolidColor=0,0,0,1
-X=(58*#Scale#)
-Y=(498*#Scale#)
-W=(117*#Scale#)
-H=(126*#Scale#)
+X=(91*#Scale#)
+Y=(495*#Scale#)
+W=(133*#Scale#)
+H=(111*#Scale#)
 MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure MfdSettings "Close()"][!CommandMeasure ThemeSwitch "Close()"][!HideMeterGroup PowerConfirm][!ShowMeterGroup AskShutdown][!Redraw]
 MouseOverAction=[!ShowMeter LitF2][!Redraw]
@@ -41,8 +41,8 @@ MouseLeaveAction=[!HideMeter LitF2][!Redraw]
 
 [LitF2]
 Meter=String
-X=(117*#Scale#)
-Y=(498*#Scale#-4)
+X=(157*#Scale#)
+Y=(495*#Scale#-4)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
 FontSize=(21*#Scale#)
@@ -57,10 +57,10 @@ Padding=5,2,5,2
 [LeftF3Icons]
 Meter=Image
 SolidColor=0,0,0,1
-X=(58*#Scale#)
-Y=(644*#Scale#)
-W=(117*#Scale#)
-H=(126*#Scale#)
+X=(91*#Scale#)
+Y=(623*#Scale#)
+W=(133*#Scale#)
+H=(111*#Scale#)
 MouseActionCursor=1
 LeftMouseUpAction=["#CURRENTPATH#..\Assets\Addons\HideDesktopIcons.exe"]
 MouseOverAction=[!ShowMeter LitF3][!Redraw]
@@ -69,8 +69,8 @@ MouseLeaveAction=[!HideMeter LitF3][!Redraw]
 
 [LitF3]
 Meter=String
-X=(117*#Scale#)
-Y=(644*#Scale#-4)
+X=(157*#Scale#)
+Y=(623*#Scale#-4)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
 FontSize=(21*#Scale#)
@@ -85,10 +85,10 @@ Padding=5,2,5,2
 [LeftF4Desktop]
 Meter=Image
 SolidColor=0,0,0,1
-X=(58*#Scale#)
-Y=(790*#Scale#)
-W=(117*#Scale#)
-H=(126*#Scale#)
+X=(91*#Scale#)
+Y=(747*#Scale#)
+W=(133*#Scale#)
+H=(111*#Scale#)
 MouseActionCursor=1
 LeftMouseUpAction=["explorer.exe" shell:::{3080F90D-D7AD-11D9-BD98-0000947B0257}]
 MouseOverAction=[!ShowMeter LitF4][!Redraw]
@@ -97,8 +97,8 @@ MouseLeaveAction=[!HideMeter LitF4][!Redraw]
 
 [LitF4]
 Meter=String
-X=(117*#Scale#)
-Y=(790*#Scale#-4)
+X=(157*#Scale#)
+Y=(747*#Scale#-4)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
 FontSize=(21*#Scale#)
@@ -113,10 +113,10 @@ Padding=5,2,5,2
 [LeftF5Theme]
 Meter=Image
 SolidColor=0,0,0,1
-X=(58*#Scale#)
-Y=(936*#Scale#)
-W=(117*#Scale#)
-H=(126*#Scale#)
+X=(91*#Scale#)
+Y=(875*#Scale#)
+W=(133*#Scale#)
+H=(111*#Scale#)
 MouseActionCursor=1
 LeftMouseUpAction=[!HideMeter ThemeHint][!HideMeterGroup PowerConfirm][!CommandMeasure ThemeSwitch "Toggle()"]
 MouseOverAction=[!ShowMeter ThemeHint][!Redraw]
@@ -125,8 +125,8 @@ MouseLeaveAction=[!HideMeter ThemeHint][!Redraw]
 
 [ThemeHint]
 Meter=String
-X=(117*#Scale#)
-Y=(936*#Scale#-4)
+X=(157*#Scale#)
+Y=(875*#Scale#-4)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
 FontSize=(21*#Scale#)
@@ -137,3 +137,12 @@ Group=FixedHints
 Hidden=1
 SolidColor=4,20,27,250
 Padding=5,2,5,2
+
+[SettingsMenuKey]
+Meter=Image
+SolidColor=0,0,0,1
+X=(462*#Scale#)
+Y=(158*#Scale#)
+W=(150*#Scale#)
+H=(74*#Scale#)
+LeftMouseUpAction=[!CommandMeasure MfdSettings "Open()"]

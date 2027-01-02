@@ -1,69 +1,38 @@
 # Anvil MFD Rainmeter Skin
 
-Turn a Windows desktop into three Star Citizen–inspired displays. Check your PC on the left, launch apps on the right, and keep a clock and network graphs above them. Each panel works independently. No game connection is needed.
+Three Star Citizen-inspired desktop displays for Windows. Monitor hardware on the left, run shortcuts and manage audio on the right, and track time and network traffic on Chrono. No game connection is required.
 
-**[Download v3.0.0 for Rainmeter](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/releases/download/v3.0.0/Anvil_LHM_3.0.0.rmskin)** · [Beginner guide and FAQ](README-FAQ.txt) · [Release notes](CHANGELOG.md)
+**[Download Anvil_LHM_3.4.0.rmskin](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/releases/download/v3.4.0/Anvil_LHM_3.4.0.rmskin)** | [Beginner guide and FAQ](README-FAQ.txt) | [Release notes](CHANGELOG.md)
 
-| System · Anvil Super Hornet | Shortcuts · Esperia Talon |
+## Install or upgrade
+
+1. Install [Rainmeter 5.0.3 or newer](https://www.rainmeter.net/) on 64-bit Windows 10 or 11.
+2. **Upgrading?** Close MFD Tools and the button editor. Back up your existing Anvil_LHM folder before installing. If available, right-click Left and choose **Back up MFD settings and buttons**. Keep this file private. See the [upgrade instructions](README-FAQ.txt) before copying old files.
+3. Open the downloaded .rmskin and select Install. In the starter panel choose **Load Displays**. If needed, use Manage Rainmeter > Anvil_LHM > Start > Start.ini > Load.
+4. Right-click any panel and choose **MFD setup wizard**. Run Rainmeter as a normal user. The optional [PawnIO driver](https://pawnio.eu/) and elevated readers can enable additional temperature readings on supported systems. Review each prompt.
+
+## Make it yours
+
+- **Left**. Bottom F1 through F5 select System, Storage, Thermals, Network and Recent. Right-edge F1 through F5 open detailed views and graphs. Click LOG for notifications.
+- **Right**. Switch between 15 pages using the bezel keys. Choose EDIT to drag, swap or add buttons. Use SHARED across themes or LOCAL for separate shortcuts. Try an app group, a link to another page or a wide volume slider.
+- **Chrono**. Click the clock for a stopwatch, countdown, one-time alarm and two world clocks. Minimize Tools to keep timers running.
+- **Themes**. Left-edge F5 on Left opens 17 themes. Choose ALL, LEFT, RIGHT or CHRONO. Right-click a panel to open Tools and save named layouts.
+- **Updates**. Choose MFD updates to check public GitHub releases. Daily checks are optional. Installation stays manual.
+
+| System | Shortcuts |
 | --- | --- |
-| ![System screen with example drive activity and temperatures](Examples/System.png) | ![Shared starter shortcuts and speakers selected](Examples/Shortcuts.png) |
+| ![Example system panel](Examples/System.png) | ![Example shortcut panel](Examples/Shortcuts.png) |
 
-![Drake Kraken clock and network panel with simulated traffic](Examples/Chrono.png)
+![Example clock and network panel](Examples/Chrono.png)
 
-*The examples use simulated readings, a fixed date and time, and generic shortcuts. They show three different themes. Selecting a theme changes all three panels together.*
+These earlier screenshots use simulated readings and generic shortcuts. The 3.4 interface has additional controls and revised artwork.
 
-## First launch
+## Documentation and source
 
-1. Install [Rainmeter 5 or newer](https://www.rainmeter.net/) on 64-bit Windows 10 or 11. Rainmeter is the desktop app that runs the displays.
-2. Download the **.rmskin** package above. Double-click it, keep loading the included skin enabled, and select **Install**.
-3. Select **Load Displays**. If setup is missing, open **Manage Rainmeter → Anvil_LHM → Start → Start.ini → Load**.
-4. Drag a blank part of a bezel to position a panel. On the left display, click **F5 on the left edge → Settings** to resize all three.
-5. On the right display, choose **Edit → + Add**. Enter a label and a web address or browse to an app. Choose **Save → Done**.
+[Shortcut and tools guide](Skins/Anvil_LHM/MFD-3.4.txt) | [Warnings, audio and automation](Skins/Anvil_LHM/MFD-3.3.txt) | [Monitoring](Skins/Anvil_LHM/MFD-3.2.txt) | [Third-party notices](ThirdParty.txt)
 
-**Upgrading from v2?** Back up your Anvil_LHM folder outside Skins, unload all three panels, and wait 30 seconds before installing. Use the old shortcut files as references. The [migration guide](README-FAQ.txt) explains what changed.
+To rebuild the C# helpers, use [Build.cmd](Skins/Anvil_LHM/@Resources/Build.cmd) on Windows with the 64-bit .NET Framework compiler. Run Package.ps1 in PowerShell 7 from a clean checkout to produce the installer, source and checksums. Never package a live skin directory.
 
-## Which F5?
+[Report a problem](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/issues) with the panel, theme, page and steps to reproduce it. Remove private data before sharing screenshots.
 
-Click the buttons drawn on the frame. The keyboard function keys are unrelated.
-
-| Left display | Left edge | Right edge |
-| --- | --- | --- |
-| F1 | Restart Windows after confirmation | System overview |
-| F2 | Shut down Windows after confirmation | Storage and RAM |
-| F3 | Toggle desktop icons | Temperature sensors |
-| F4 | Show the desktop | Network activity by app |
-| F5 | Themes and settings | Recent files |
-
-**Right display.** Anvil uses nine buttons along the bottom. Other themes have 15 pages, with F1–F5 on the left, F6–F10 along the bottom, and F11–F15 on the right. Each page has 20 positions. Unused shortcuts hide when you finish editing.
-
-**Shared** follows you across themes. **Local** keeps a separate layout for each theme. Start with Shared for the included shortcuts and audio controls. Speakers and Headphones work best with two enabled Windows outputs with those names.
-
-**Chrono** shows local time, date, download and upload rates. Choose 12 or 24 hours and set graph limits in Settings.
-
-## 17 themes
-
-| F5 page 1 | F5 page 2 | F5 page 3 |
-| --- | --- | --- |
-| Anvil Super Hornet | Origin 890 Jump | Esperia Talon |
-| MISC Freelancer MAX | Consolidated Outland Pioneer | Aopoa Khartu-al |
-| RSI Polaris | Mirai Guardian MX | Gatac Railen |
-| Crusader C2 Hercules Starlifter | Kruger L-21 Wolf | Banu Merchantman |
-| Aegis Idris | Argo MOLE | Vanduul Scythe |
-| Drake Kraken | Grey's Market Shiv | |
-
-The Kraken, Pioneer and Merchantman have clear center rings. The other 14 themes include ship overlays.
-
-## Temperatures and permissions
-
-The [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) library is included. If CPU temperature is missing, click **Start CPU** on the left panel. Some sensors require the optional [PawnIO](https://pawnio.eu/) driver. Use **PawnIO Setup** in Start.ini if needed. The installer runs only when selected. Keep Rainmeter itself unelevated. Review Windows prompts before approving a reader or driver.
-
-The Network and Recent pages can display private application and file names. Switch to System before screen sharing. The [FAQ](README-FAQ.txt) covers missing readings, device names, blank shortcut pages and uninstalling.
-
-## Project files
-
-- [Release downloads](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/releases) include the installer, source archive, guide and SHA-256 checksums.
-- [Build.cmd](Skins/Anvil_LHM/@Resources/Build.cmd) recompiles the bundled C# helpers on Windows with the 64-bit .NET Framework compiler. Run it with the panels unloaded. Use a clean checkout and PowerShell 7 to run [Package.ps1](Package.ps1).
-- [Third-party notices](ThirdParty.txt) cover the included libraries and driver installer. [Report a problem](https://github.com/blakeret4233/Anvil-MFD-Rainmeter-Skin/issues) with the theme, panel, page and reproduction steps.
-
-Unofficial fan project by RekkitC15. Star Citizen and related names and artwork belong to their respective owners. This project is independent of Cloud Imperium Games.
-
+Unofficial fan project by RekkitC15. Star Citizen and its associated artwork belong to their respective owners. This project is independent of Cloud Imperium Games.

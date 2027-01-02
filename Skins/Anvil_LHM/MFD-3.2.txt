@@ -1,0 +1,67 @@
+ANVIL MFD 3.2  /  GUIDE
+
+LEFT MFD NAVIGATION
+  Use the bottom keys for primary views and the right keys for details.
+  Both rows work directly from any page. The key that lights up shows
+  which screen is active. Left-edge F5 still opens the theme gallery.
+
+  KEY    BOTTOM                  RIGHT
+  F1     System                  System details
+  F2     Storage                 Drive details
+  F3     Thermals                Hardware history
+  F4     Network                 Network history
+  F5     Recent files            Processes
+
+  On the detail views, click the title to return to the corresponding
+  primary page. Original top shortcuts remain available where present.
+
+F1  SYSTEM DETAILS
+  Shows hardware names, CPU clocks reported by Windows, load, power,
+  memory and uptime. Hover over the graphics row for the adapter list.
+  Windows may report nominal CPU frequencies instead of live boost clocks.
+
+F2  DRIVE DETAILS
+  Use the arrows or scroll to change physical disk. Select Activity,
+  Read speed or Write speed to plot up to one minute of recent readings.
+  Data is sampled while Drive details is open. Drive letters can share
+  a physical disk. Wear is the reported percentage used, not life left.
+  Health, wear, temperature and rates depend on Windows and drive support.
+  Two dashes mean no reading was available. No permissions are changed.
+
+F3  THERMALS  >  HARDWARE HISTORY
+  Select a row to plot its last 60 seconds. Scroll over the rows or use
+  the footer arrows to cycle through all eight readings. The display
+  remembers your selection. The first five are CPU load, GPU load,
+  RAM usage, CPU temperature and GPU temperature. Continue for VRAM
+  usage, CPU power and GPU power. A missing reading shows -- or N/A.
+  The graph starts filling when Left loads. The line stops at gaps.
+
+  Click LOAD WARN to cycle the percentage warning from 60 to 100 in
+  steps of 5. It defaults to 90 and applies to CPU, GPU, RAM and VRAM
+  usage. The temperature warning and critical settings are in MFD
+  Settings. The amber line shows the selected warning level.
+  These are visual indicators only. They do not control hardware.
+
+F4  NETWORK  >  NETWORK HISTORY
+  Select DOWNLOAD or UPLOAD for a one-minute graph. K/s and M/s use
+  1024 and 1048576 bytes per second. Peak and transferred amounts cover
+  the current Left MFD session. Totals are estimates from sampled rates.
+  RESET TOTALS clears peaks and totals. Click the title to return to
+  the original per-application network screen.
+
+F5  FILES  >  TASKS
+  Sort by CPU or RAM with the footer button. Scroll for more processes.
+  A sample takes about one second and repeats every five seconds while
+  open. CPU is a share of the whole machine. RAM is the working set.
+  Windows may restrict which processes can be sampled. This view cannot
+  terminate programs. The header returns to your recent files.
+
+History and totals clear when the skin reloads, including theme changes.
+The Left MFD backup includes your graph selection and load warning.
+Use the 3.2 restore tool for backups with these options. No additional
+installation or Windows permission changes are required for these views.
+Existing hardware readers still determine which sensors are available.
+
+For developers, Left\Build32.cmd rebuilds the hardware and process samplers, backup
+helper and existing Right MFD tools. MFD-3.1.txt covers profiles,
+audio devices, icons, gallery navigation and backups.

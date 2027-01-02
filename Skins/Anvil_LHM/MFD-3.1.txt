@@ -1,0 +1,42 @@
+ANVIL MFD 3.1  /  GUIDE
+
+Left MFD
+  Left-edge F5 opens a six-card theme gallery. Use PREV and NEXT, then
+  choose ALL, LEFT, RIGHT or CHRONO before selecting the preview.
+  Choose SETTINGS and click "Size / ALL >" to cycle through ALL, LEFT,
+  RIGHT and CHRONO. Use + or - to change the selected size. APPLY saves
+  your changes. MIXED means the panels currently have different sizes.
+
+Right MFD
+  Click EDIT, choose a shortcut and select Choose PNG, Auto or No icon.
+  Auto reads the Windows icon for supported local files. A website keeps
+  its text label unless you choose a PNG. No website icons are downloaded.
+  Use a PNG no larger than 4096 pixels per side and 8 MB.
+  To make an audio button on any page, select EDIT, click + ADD, and
+  choose Audio output for speakers or Audio input for microphones.
+  Select a connected device,
+  adjust the label or PNG, then select Save and DONE. Click the button to
+  make that device the default. ON highlights the selected device. OFFLINE
+  means the device was missing at the last scan. Click again to rescan or
+  right-click to edit. Use Refresh devices after connecting a new device.
+  Input buttons set both Windows default recording and communications
+  devices. Apps with their own microphone selection must use Default
+  to follow Windows. MIC indicates another available microphone.
+  Input status refreshes about every 8 seconds while the page is open.
+
+  The original audio pair is on Shared page 1 and Anvil Local page 1. Right-click Speakers
+  or Headphones to assign Windows outputs. You can also right-click the
+  bezel and choose Assign playback devices. Auto matches a unique name.
+  Choose a specific device for custom names or multiple similar devices.
+  A disconnected assignment stays saved. Reconnect it or choose another.
+
+Backups
+  Close any open editors first. Right-click the left bezel to back up or
+  restore your MFD settings and buttons. Save the ZIP outside the skin.
+  It contains your theme, display preferences, page selections, button
+  profiles, custom PNGs and playback IDs. Treat this as private data.
+  Only restore your own trusted ZIP. Shortcuts can launch programs.
+  Restoring replaces settings and creates a recovery ZIP in Assets\Backups.
+  Rainmeter controls desktop positions separately. Use Rainmeter's layout
+  manager to save window positions. Applications and drivers are excluded.
+

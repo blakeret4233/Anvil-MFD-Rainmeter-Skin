@@ -15,7 +15,7 @@ ScriptFile=#CURRENTPATH#Pages.lua
 
 [TableType]
 FontFace=#ThemeFont#
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 FontColor=#ThemeReadout#
 AntiAlias=1
 StringAlign=LeftCenter
@@ -38,13 +38,15 @@ Shape6=Rectangle 0,(454*#TableZoom#*#Scale#),(1264*#TableWide#*#Scale#),(57*#Tab
 Shape7=Rectangle 0,(568*#TableZoom#*#Scale#),(1264*#TableWide#*#Scale#),(57*#TableZoom#*#Scale#) | Fill Color 19,51,59,115 | StrokeWidth 0
 
 [ViewTitle]
+LeftMouseUpAction=[!CommandMeasure LeftPages "Alternate()"]
+SolidColor=0,0,0,1
 Meter=String
 MeterStyle=TableType
 X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(536-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(395*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(27*#TableWide#*#Scale#)
+FontSize=((27*#TableWide#*#Scale#)*#ReadoutSize#/100)
 FontWeight=600
 
 [ViewSummary]
@@ -54,7 +56,7 @@ X=((#TableCenter#+(1638-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(536-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(820*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(23*#TableWide#*#Scale#)
+FontSize=((23*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [ViewStatus]
@@ -64,7 +66,7 @@ X=((#TableCenter#+(405-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=(#TViewStatusY#*#Scale#-#InsetY#)
 W=(726*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [ViewAction]
@@ -75,7 +77,7 @@ X=((#TableCenter#+(1385-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=(#TViewActionY#*#Scale#-#InsetY#)
 W=(280*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(16*#TableWide#*#Scale#)
+FontSize=((16*#TableWide#*#Scale#)*#ReadoutSize#/100)
 LeftMouseUpAction=[!CommandMeasure LeftPages "Details()"]
 MouseOverAction=[!HideMeterGroup FixedHints][!ShowMeter FixedDetails][!Redraw]
 MouseLeaveAction=[!HideMeter FixedDetails][!Redraw]
@@ -87,30 +89,32 @@ X=((#TableCenter#+(1523-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=(#TViewCountY#*#Scale#-#InsetY#)
 W=(170*#TableWide#*#Scale#)
 StringAlign=CenterCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Prev]
+Hidden=((#MfdPage# = 1) || (#SecondaryKey# = 1))
 Meter=String
 MeterStyle=TableType
 X=((#TableCenter#+(1420-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=(#TPrevY#*#Scale#-#InsetY#)
 W=(46*#TableWide#*#Scale#)
 StringAlign=CenterCenter
-FontSize=(24*#TableWide#*#Scale#)
+FontSize=((24*#TableWide#*#Scale#)*#ReadoutSize#/100)
 Text="<"
 FontColor=#ThemeAccent#
 SolidColor=16,52,58,225
 LeftMouseUpAction=[!CommandMeasure LeftPages "Scroll(-1)"]
 
 [Next]
+Hidden=((#MfdPage# = 1) || (#SecondaryKey# = 1))
 Meter=String
 MeterStyle=TableType
 X=((#TableCenter#+(1632-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=(#TNextY#*#Scale#-#InsetY#)
 W=(46*#TableWide#*#Scale#)
 StringAlign=CenterCenter
-FontSize=(24*#TableWide#*#Scale#)
+FontSize=((24*#TableWide#*#Scale#)*#ReadoutSize#/100)
 Text=">"
 FontColor=#ThemeAccent#
 SolidColor=16,52,58,225
@@ -123,7 +127,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(592-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Col2]
@@ -133,7 +137,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(592-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Col3]
@@ -143,7 +147,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(592-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Col4]
@@ -153,7 +157,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(592-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell1x1]
@@ -163,7 +167,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(645-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell1x2]
@@ -173,7 +177,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(645-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell1x3]
@@ -183,7 +187,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(645-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell1x4]
@@ -193,8 +197,10 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(645-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
+
+@IncludeHistory=#CURRENTPATH#History.inc
 
 [RowHit1]
 MouseOverAction=[!CommandMeasure LeftPages "RowHint(1,true)"]
@@ -218,7 +224,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(702-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell2x2]
@@ -228,7 +234,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(702-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell2x3]
@@ -238,7 +244,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(702-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell2x4]
@@ -248,7 +254,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(702-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [DriveBar1]
@@ -282,7 +288,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(759-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell3x2]
@@ -292,7 +298,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(759-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell3x3]
@@ -302,7 +308,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(759-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell3x4]
@@ -312,7 +318,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(759-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [RowHit3]
@@ -337,7 +343,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(816-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell4x2]
@@ -347,7 +353,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(816-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell4x3]
@@ -357,7 +363,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(816-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell4x4]
@@ -367,7 +373,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(816-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [DriveBar2]
@@ -401,7 +407,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(873-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell5x2]
@@ -411,7 +417,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(873-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell5x3]
@@ -421,7 +427,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(873-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell5x4]
@@ -431,7 +437,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(873-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [RowHit5]
@@ -456,7 +462,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(930-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell6x2]
@@ -466,7 +472,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(930-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell6x3]
@@ -476,7 +482,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(930-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell6x4]
@@ -486,7 +492,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(930-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [DriveBar3]
@@ -520,7 +526,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(987-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell7x2]
@@ -530,7 +536,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(987-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell7x3]
@@ -540,7 +546,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(987-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell7x4]
@@ -550,7 +556,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(987-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [RowHit7]
@@ -575,7 +581,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1044-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell8x2]
@@ -585,7 +591,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1044-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell8x3]
@@ -595,7 +601,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1044-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell8x4]
@@ -605,7 +611,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1044-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [DriveBar4]
@@ -639,7 +645,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1101-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell9x2]
@@ -649,7 +655,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1101-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell9x3]
@@ -659,7 +665,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1101-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell9x4]
@@ -669,7 +675,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1101-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [RowHit9]
@@ -694,7 +700,7 @@ X=((#TableCenter#+(409-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1158-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(555*#TableWide#*#Scale#)
 StringAlign=LeftCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell10x2]
@@ -704,7 +710,7 @@ X=((#TableCenter#+(1167-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1158-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(192*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell10x3]
@@ -714,7 +720,7 @@ X=((#TableCenter#+(1403-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1158-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [Cell10x4]
@@ -724,7 +730,7 @@ X=((#TableCenter#+(1641-1024)*#TableWide#)*#Scale#-#BezelInset#)
 Y=((505+(1158-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#)
 W=(225*#TableWide#*#Scale#)
 StringAlign=RightCenter
-FontSize=(21*#TableWide#*#Scale#)
+FontSize=((21*#TableWide#*#Scale#)*#ReadoutSize#/100)
 
 
 [DriveBar5]
@@ -759,7 +765,7 @@ Y=(#TFixedDetailsY#*#Scale#-#InsetY#-4)
 W=(974*#TableWide#*#Scale#)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
-FontSize=(18*#TableWide#*#Scale#)
+FontSize=((18*#TableWide#*#Scale#)*#ReadoutSize#/100)
 FontColor=#ThemeReadout#
 SolidColor=4,20,27,252
 AntiAlias=1
@@ -775,7 +781,7 @@ Y=((505+(617-505)*#TableZoom#-#TableShift#)*#Scale#-#InsetY#-4)
 W=(1248*#TableWide#*#Scale#)
 StringAlign=CenterBottom
 FontFace=#ThemeFont#
-FontSize=(19*#TableWide#*#Scale#)
+FontSize=((19*#TableWide#*#Scale#)*#ReadoutSize#/100)
 FontColor=#ThemeReadout#
 SolidColor=4,20,27,252
 AntiAlias=1

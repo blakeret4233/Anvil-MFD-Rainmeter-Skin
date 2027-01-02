@@ -18,6 +18,6 @@ ThemePaper=225,245,248
 ThemeDim=147,184,198
 ThemeDownload=88,238,205
 ThemeUpload=255,179,96
-ThemeKeyGlow=255,196,84
+ThemeKeyGlow=99,242,209
 ThemeKeyEdge=255,219,136
 ThemeKeyText=0,0,0

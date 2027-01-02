@@ -15,13 +15,14 @@ end
 
 local function available(id)
  local root=assets..'Themes\\'..id..'\\'
- local art
+ local art,preview,accent
  for _,name in ipairs(required) do
   local text=read(root..name..'.inc')
   if not text or not text:find('%S') then return false end
   if name=='Style' then
    local folder=text:match('ThemeArt=#CURRENTPATH#%.%.\\Assets\\([%w_%-]+)\\')
    if not folder then return false end
+   accent=text:match('ThemeAccent=([%d,]+)') or '155,223,220'
    art=assets..folder..'\\'
   elseif name:sub(-5)=='Frame' then
    local images=0
@@ -29,18 +30,33 @@ local function available(id)
     local image=io.open(art..file,'rb')
     if not image then return false end
     image:close()
+    if name=='LeftFrame' and not preview then preview=art..file end
     images=images+1
    end
    if images==0 then return false end
   end
  end
- return true
+ local cached=root..'Preview.png'
+ local thumb=io.open(cached,'rb')
+ if thumb then thumb:close();preview=cached end
+ return preview,accent
 end
 
 function Initialize()
  parent=SKIN:GetVariable('CURRENTCONFIG'):match('^(.*\\)[^\\]+$')
  assets=SKIN:GetVariable('SKINSPATH')..parent..'Assets\\'
  opened=false
+end
+
+local panels={'Left','Right','Chrono'}
+local files={Left='Theme.inc',Right='ThemeRight.inc',Chrono='ThemeChrono.inc'}
+local target,chosen
+local function selected()
+ if target==1 then
+  if chosen.Left==chosen.Right and chosen.Left==chosen.Chrono then return chosen.Left end
+  return nil
+ end
+ return chosen[panels[target-1]]
 end
 
 local function catalog()
@@ -50,10 +66,15 @@ local function catalog()
  if not f then return end
  for line in f:lines() do
   local id,name=line:match('^([%w_%-]+)|([^%c]+)')
-  if id and not seen[id:lower()] and available(id) then
+  local preview,accent
+  if id and not seen[id:lower()] then preview,accent=available(id) end
+  if preview then
    seen[id:lower()]=true
-   themes[#themes+1]={id=id,name=name}
-   if id==SKIN:GetVariable('ThemeId') then first=1+pageSize*math.floor((#themes-1)/pageSize) end
+   local maker,model=name:match('^(%S+) (.+)$')
+   if id=='Pioneer' or id=='Shiv' then maker,model=name:match('^(.+) (%S+)$') end
+   if id=='Anvil' then model='Super Hornet' elseif id=='Crusader' then model='C2 Hercules' end
+   themes[#themes+1]={id=id,maker=string.upper(maker or id),model=model or name,preview=preview,accent=accent}
+   if id==selected() then first=1+pageSize*math.floor((#themes-1)/pageSize) end
   end
  end
  f:close()
@@ -67,13 +88,27 @@ end
 
 local function draw()
  SKIN:Bang('!ShowMeterGroup','ThemeMenu')
+ local accent=SKIN:GetVariable('ThemeAccent')
+ for i=1,4 do
+  local meter='ThemeTarget'..i
+  SKIN:Bang('!SetOption',meter,'SolidColor',i==target and accent or '14,51,62')
+  SKIN:Bang('!SetOption',meter,'FontColor',i==target and '3,17,24' or '222,242,245')
+ end
  for i=1,pageSize do
   local item=themes[first+i-1]
-  local row='ThemeRow'..i
-  SKIN:Bang('!SetOption',row,'SolidColor','13,42,51')
-  SKIN:Bang('!SetOption',row,'Text',item and item.name or '')
-  if not item then SKIN:Bang('!HideMeter',row) end
-  if not item or item.id~=SKIN:GetVariable('ThemeId') then SKIN:Bang('!HideMeter','ThemeMark'..i) end
+  if not item then
+   SKIN:Bang('!HideMeterGroup','Tile'..i)
+  else
+   local function option(m,k,v) SKIN:Bang('!SetOption','Theme'..m..i,k,v) end
+   option('Preview','ImageName',item.preview)
+   option('Maker','Text',item.maker)
+   option('Maker','FontColor',item.accent)
+   option('Row','Text',item.model)
+   option('Hit','SolidColor','255,255,255,1')
+   if item.id==selected() then
+    option('Mark','Shape','Rectangle 0,0,(330*#Scale#),(237*#Scale#),4 | Fill Color '..item.accent..',12 | Stroke Color '..item.accent..' | StrokeWidth 2')
+   else SKIN:Bang('!HideMeter','ThemeMark'..i) end
+  end
  end
  if first==1 then SKIN:Bang('!HideMeter','ThemePrev') end
  if first+pageSize>#themes then SKIN:Bang('!HideMeter','ThemeNext') end
@@ -83,9 +118,24 @@ local function draw()
  SKIN:Bang('!UpdateMeterGroup','ThemeMenu')
  SKIN:Bang('!Redraw')
 end
+function Target(i)
+ if not opened or i<1 or i>4 then return end
+ target=i
+ first=1
+ for pos,item in ipairs(themes) do
+  if item.id==selected() then first=1+pageSize*math.floor((pos-1)/pageSize) end
+ end
+ draw()
+end
 function Toggle()
  SKIN:Bang('!CommandMeasure','MfdSettings','Close()')
  if opened then Close(); return end
+ chosen={}
+ for _,panel in ipairs(panels) do
+  chosen[panel]=(read(assets..files[panel]) or ''):match('ThemeId=([%w_%-]+)')
+ end
+ target=1
+ if not selected() then target=2 end
  catalog()
  opened=true
  draw()
@@ -100,8 +150,15 @@ function Pick(i)
  local item=themes[first+i-1]
  if not item or not available(item.id) then catalog();draw();return end
  Close()
- if item.id==SKIN:GetVariable('ThemeId') then return end
- SKIN:Bang('!WriteKeyValue','Variables','ThemeId',item.id,assets..'Theme.inc')
- for _,panel in ipairs({'Right','Chrono'}) do SKIN:Bang('!Refresh',parent..panel) end
- SKIN:Bang('!Refresh')
+ local changed={}
+ for i,panel in ipairs(panels) do
+  if (target==1 or target==i+1) and chosen[panel]~=item.id then
+   SKIN:Bang('!WriteKeyValue','Variables','ThemeId',item.id,assets..files[panel])
+   changed[panel]=true
+  end
+ end
+ for _,panel in ipairs({'Right','Chrono'}) do
+  if changed[panel] then SKIN:Bang('!Refresh',parent..panel) end
+ end
+ if changed.Left then SKIN:Bang('!Refresh') end
 end

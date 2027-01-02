@@ -1,400 +1,554 @@
-[TabStyle]
-Y=(373*#Scale#-#InsetY#)
-FontFace=#ThemeFont#
-FontSize=(21*#Scale#)
-StringAlign=CenterCenter
-AntiAlias=1
-DynamicVariables=1
-FontColor=#ThemeMuted#
-
-[TabLamp1]
-Meter=Shape
-X=(381*#Scale#-#BezelInset#)
-Y=(348*#Scale#-#InsetY#)
-Shape=Rectangle 0,0,(132*#Scale#),(50*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,65 | StrokeWidth 0
-Shape2=Rectangle (4*#Scale#),(4*#Scale#),(124*#Scale#),(42*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,235 | StrokeWidth 1 | Stroke Color #ThemeEdge#,255
-Hidden=(#MfdPage# <> 1)
-DynamicVariables=1
-
-[TabOn1]
-Meter=String
-MeterStyle=TabStyle
-X=(447*#Scale#-#BezelInset#)
-Text=SYSTEM
-FontColor=#ThemeInk#,255
-Hidden=(#MfdPage# <> 1)
-
 [TabOff1]
 Meter=String
-MeterStyle=TabStyle
-X=(447*#Scale#-#BezelInset#)
-Text=SYSTEM
-Hidden=(#MfdPage# = 1)
-
-[TabHit1]
-Meter=Image
-SolidColor=0,0,0,1
-X=(385*#Scale#-#BezelInset#)
-Y=(352*#Scale#-#InsetY#)
-W=(124*#Scale#)
-H=(42*#Scale#)
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(1)"]
-
-; Mask only the lettering printed in the source artwork.
-[ActivePageKey]
-Meter=Shape
-X=(Round(1788*#Scale#)-Round(17*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)-Round(13*#Scale#)-#InsetY#)
-Shape=Rectangle 0,0,(2*Round(17*#Scale#)),(2*Round(13*#Scale#)),(5*#Scale#) | Fill Color 38,39,41,255 | StrokeWidth 0
-DynamicVariables=1
-
-[PageKeyText]
-FontFace=#ThemeKeyFont#
-FontWeight=600
-FontSize=(19*#Scale#)
+X=(530*#Scale#)
+Y=(1209*#Scale#)
 StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
 AntiAlias=1
-Text=F#MfdPage#
+Text=SYS
+Hidden=(#PrimaryKey# = 1)
 DynamicVariables=1
+FontWeight=500
+
+
+[TabOff2]
+Meter=String
+X=(728*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=DRIVE
+Hidden=(#PrimaryKey# = 2)
+DynamicVariables=1
+FontWeight=500
+
+
+[TabOff3]
+Meter=String
+X=(923*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=TEMP
+Hidden=(#PrimaryKey# = 3)
+DynamicVariables=1
+FontWeight=500
+
+
+[TabOff4]
+Meter=String
+X=(1121*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=NET
+Hidden=(#PrimaryKey# = 4)
+DynamicVariables=1
+FontWeight=500
+
+
+[TabOff5]
+Meter=String
+X=(1320*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=FILES
+Hidden=(#PrimaryKey# = 5)
+DynamicVariables=1
+FontWeight=500
+
+
+[KeyGlow1]
+Meter=String
+X=(1706*#Scale#)
+Y=(426*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeKeyFont#
+FontSize=(26*#Scale#)
+FontColor=#ThemeAccent#
+AntiAlias=1
+Text=F1
+Hidden=(#SecondaryKey# <> 1)
+DynamicVariables=1
+SolidColor=31,34,39,255
+Padding=4,3,4,3
 StringEffect=Border
-FontColor=35,255,117,35
-FontEffectColor=25,255,107,16
-
-[KeyHalo0]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((-4)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((0)*#Scale#)-#InsetY#)
-
-[KeyHalo1]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((4)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((0)*#Scale#)-#InsetY#)
-
-[KeyHalo2]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((0)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((-4)*#Scale#)-#InsetY#)
-
-[KeyHalo3]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((0)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((4)*#Scale#)-#InsetY#)
-
-[KeyHalo4]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((-2)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((-2)*#Scale#)-#InsetY#)
-
-[KeyHalo5]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((2)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((-2)*#Scale#)-#InsetY#)
-
-[KeyHalo6]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((2)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((2)*#Scale#)-#InsetY#)
-
-[KeyHalo7]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((-2)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((2)*#Scale#)-#InsetY#)
-
-[ActivePageKeyLabel]
-Meter=String
-MeterStyle=PageKeyText
-X=(Round(1788*#Scale#)+Round((0)*#Scale#)-#BezelInset#)
-Y=(Round((474+151.5*(#MfdPage#-1))*#Scale#)+Round((0)*#Scale#)-#InsetY#)
-FontColor=133,255,177,255
-FontEffectColor=30,255,111,105
-
+FontEffectColor=#ThemeAccent#,75
+FontWeight=600
 
 [RightF1]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1745*#Scale#-#BezelInset#)
-Y=(437*#Scale#-#InsetY#)
-W=(84*#Scale#)
-H=(78*#Scale#)
+X=(1648*#Scale#)
+Y=(374*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "OpenView(1)"]
 MouseOverAction=[!ShowMeter RightHint1][!Redraw]
 MouseLeaveAction=[!HideMeter RightHint1][!Redraw]
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(1)"]
 
-[RightHint1]
-Meter=String
-MeterStyle=TabStyle
-X=(Round(1745*#Scale#)+Round(84*#Scale#)/2-#BezelInset#)
-Y=(437*#Scale#-#InsetY#-4)
-StringAlign=CenterBottom
-FontColor=#ThemeReadout#
-SolidColor=4,20,27,248
-W=(2*Round(128*#Scale#/2))
-Text=System
-Hidden=1
-DynamicVariables=0
 
-[TabLamp2]
+[TabMask1]
 Meter=Shape
-X=(516*#Scale#-#BezelInset#)
-Y=(348*#Scale#-#InsetY#)
-Shape=Rectangle 0,0,(196*#Scale#),(50*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,65 | StrokeWidth 0
-Shape2=Rectangle (4*#Scale#),(4*#Scale#),(188*#Scale#),(42*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,235 | StrokeWidth 1 | Stroke Color #ThemeEdge#,255
-Hidden=(#MfdPage# <> 2)
+X=(468*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#PrimaryKey# <> 1)
 DynamicVariables=1
 
-[TabOn2]
+[TabLit1]
 Meter=String
-MeterStyle=TabStyle
-X=(614*#Scale#-#BezelInset#)
-Text=STORAGE
-FontColor=#ThemeInk#,255
-Hidden=(#MfdPage# <> 2)
+X=(530*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=SYS
+Hidden=(#PrimaryKey# <> 1)
+DynamicVariables=1
+FontWeight=700
 
-[TabOff2]
-Meter=String
-MeterStyle=TabStyle
-X=(614*#Scale#-#BezelInset#)
-Text=STORAGE
-Hidden=(#MfdPage# = 2)
-
-[TabHit2]
+[TabHit1]
 Meter=Image
 SolidColor=0,0,0,1
-X=(520*#Scale#-#BezelInset#)
-Y=(352*#Scale#-#InsetY#)
-W=(188*#Scale#)
-H=(42*#Scale#)
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(2)"]
+X=(462*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "Go(1)"]
+MouseOverAction=[!ShowMeter BottomHint1][!Redraw]
+MouseLeaveAction=[!HideMeter BottomHint1][!Redraw]
+
+[KeyGlow2]
+Meter=String
+X=(1706*#Scale#)
+Y=(561*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeKeyFont#
+FontSize=(26*#Scale#)
+FontColor=#ThemeAccent#
+AntiAlias=1
+Text=F2
+Hidden=(#SecondaryKey# <> 2)
+DynamicVariables=1
+SolidColor=31,34,39,255
+Padding=4,3,4,3
+StringEffect=Border
+FontEffectColor=#ThemeAccent#,75
+FontWeight=600
 
 [RightF2]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1745*#Scale#-#BezelInset#)
-Y=(588*#Scale#-#InsetY#)
-W=(84*#Scale#)
-H=(78*#Scale#)
+X=(1648*#Scale#)
+Y=(509*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "OpenView(2)"]
 MouseOverAction=[!ShowMeter RightHint2][!Redraw]
 MouseLeaveAction=[!HideMeter RightHint2][!Redraw]
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(2)"]
 
-[RightHint2]
-Meter=String
-MeterStyle=TabStyle
-X=(Round(1745*#Scale#)+Round(84*#Scale#)/2-#BezelInset#)
-Y=(588*#Scale#-#InsetY#-4)
-StringAlign=CenterBottom
-FontColor=#ThemeReadout#
-SolidColor=4,20,27,248
-W=(2*Round(144*#Scale#/2))
-Text=Storage
-Hidden=1
-DynamicVariables=0
 
-[TabLamp3]
+[TabMask2]
 Meter=Shape
-X=(715*#Scale#-#BezelInset#)
-Y=(348*#Scale#-#InsetY#)
-Shape=Rectangle 0,0,(160*#Scale#),(50*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,65 | StrokeWidth 0
-Shape2=Rectangle (4*#Scale#),(4*#Scale#),(152*#Scale#),(42*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,235 | StrokeWidth 1 | Stroke Color #ThemeEdge#,255
-Hidden=(#MfdPage# <> 3)
+X=(667*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#PrimaryKey# <> 2)
 DynamicVariables=1
 
-[TabOn3]
+[TabLit2]
 Meter=String
-MeterStyle=TabStyle
-X=(795*#Scale#-#BezelInset#)
-Text=THERMALS
-FontColor=#ThemeInk#,255
-Hidden=(#MfdPage# <> 3)
+X=(728*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=DRIVE
+Hidden=(#PrimaryKey# <> 2)
+DynamicVariables=1
+FontWeight=700
 
-[TabOff3]
-Meter=String
-MeterStyle=TabStyle
-X=(795*#Scale#-#BezelInset#)
-Text=THERMALS
-Hidden=(#MfdPage# = 3)
-
-[TabHit3]
+[TabHit2]
 Meter=Image
 SolidColor=0,0,0,1
-X=(719*#Scale#-#BezelInset#)
-Y=(352*#Scale#-#InsetY#)
-W=(152*#Scale#)
-H=(42*#Scale#)
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(3)"]
+X=(660*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "Go(2)"]
+MouseOverAction=[!ShowMeter BottomHint2][!Redraw]
+MouseLeaveAction=[!HideMeter BottomHint2][!Redraw]
+
+[KeyGlow3]
+Meter=String
+X=(1706*#Scale#)
+Y=(695*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeKeyFont#
+FontSize=(26*#Scale#)
+FontColor=#ThemeAccent#
+AntiAlias=1
+Text=F3
+Hidden=(#SecondaryKey# <> 3)
+DynamicVariables=1
+SolidColor=31,34,39,255
+Padding=4,3,4,3
+StringEffect=Border
+FontEffectColor=#ThemeAccent#,75
+FontWeight=600
 
 [RightF3]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1745*#Scale#-#BezelInset#)
-Y=(740*#Scale#-#InsetY#)
-W=(84*#Scale#)
-H=(78*#Scale#)
+X=(1648*#Scale#)
+Y=(643*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "OpenView(3)"]
 MouseOverAction=[!ShowMeter RightHint3][!Redraw]
 MouseLeaveAction=[!HideMeter RightHint3][!Redraw]
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(3)"]
 
-[RightHint3]
-Meter=String
-MeterStyle=TabStyle
-X=(Round(1745*#Scale#)+Round(84*#Scale#)/2-#BezelInset#)
-Y=(740*#Scale#-#InsetY#-4)
-StringAlign=CenterBottom
-FontColor=#ThemeReadout#
-SolidColor=4,20,27,248
-W=(2*Round(160*#Scale#/2))
-Text=Thermals
-Hidden=1
-DynamicVariables=0
 
-[TabLamp4]
+[TabMask3]
 Meter=Shape
-X=(879*#Scale#-#BezelInset#)
-Y=(348*#Scale#-#InsetY#)
-Shape=Rectangle 0,0,(144*#Scale#),(50*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,65 | StrokeWidth 0
-Shape2=Rectangle (4*#Scale#),(4*#Scale#),(136*#Scale#),(42*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,235 | StrokeWidth 1 | Stroke Color #ThemeEdge#,255
-Hidden=(#MfdPage# <> 4)
+X=(861*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#PrimaryKey# <> 3)
 DynamicVariables=1
 
-[TabOn4]
+[TabLit3]
 Meter=String
-MeterStyle=TabStyle
-X=(951*#Scale#-#BezelInset#)
-Text=NETWORK
-FontColor=#ThemeInk#,255
-Hidden=(#MfdPage# <> 4)
+X=(923*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=TEMP
+Hidden=(#PrimaryKey# <> 3)
+DynamicVariables=1
+FontWeight=700
 
-[TabOff4]
-Meter=String
-MeterStyle=TabStyle
-X=(951*#Scale#-#BezelInset#)
-Text=NETWORK
-Hidden=(#MfdPage# = 4)
-
-[TabHit4]
+[TabHit3]
 Meter=Image
 SolidColor=0,0,0,1
-X=(883*#Scale#-#BezelInset#)
-Y=(352*#Scale#-#InsetY#)
-W=(136*#Scale#)
-H=(42*#Scale#)
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(4)"]
+X=(855*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "Go(3)"]
+MouseOverAction=[!ShowMeter BottomHint3][!Redraw]
+MouseLeaveAction=[!HideMeter BottomHint3][!Redraw]
+
+[KeyGlow4]
+Meter=String
+X=(1706*#Scale#)
+Y=(829*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeKeyFont#
+FontSize=(26*#Scale#)
+FontColor=#ThemeAccent#
+AntiAlias=1
+Text=F4
+Hidden=(#SecondaryKey# <> 4)
+DynamicVariables=1
+SolidColor=31,34,39,255
+Padding=4,3,4,3
+StringEffect=Border
+FontEffectColor=#ThemeAccent#,75
+FontWeight=600
 
 [RightF4]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1745*#Scale#-#BezelInset#)
-Y=(891*#Scale#-#InsetY#)
-W=(84*#Scale#)
-H=(78*#Scale#)
+X=(1648*#Scale#)
+Y=(777*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "OpenView(4)"]
 MouseOverAction=[!ShowMeter RightHint4][!Redraw]
 MouseLeaveAction=[!HideMeter RightHint4][!Redraw]
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(4)"]
 
-[RightHint4]
-Meter=String
-MeterStyle=TabStyle
-X=(Round(1745*#Scale#)+Round(84*#Scale#)/2-#BezelInset#)
-Y=(891*#Scale#-#InsetY#-4)
-StringAlign=CenterBottom
-FontColor=#ThemeReadout#
-SolidColor=4,20,27,248
-W=(2*Round(144*#Scale#/2))
-Text=Network
-Hidden=1
-DynamicVariables=0
 
-[TabLamp5]
+[TabMask4]
 Meter=Shape
-X=(1027*#Scale#-#BezelInset#)
-Y=(348*#Scale#-#InsetY#)
-Shape=Rectangle 0,0,(154*#Scale#),(50*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,65 | StrokeWidth 0
-Shape2=Rectangle (4*#Scale#),(4*#Scale#),(146*#Scale#),(42*#Scale#),(5*#Scale#) | Fill Color #ThemeActive#,235 | StrokeWidth 1 | Stroke Color #ThemeEdge#,255
-Hidden=(#MfdPage# <> 5)
+X=(1060*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#PrimaryKey# <> 4)
 DynamicVariables=1
 
-[TabOn5]
+[TabLit4]
 Meter=String
-MeterStyle=TabStyle
-X=(1104*#Scale#-#BezelInset#)
-Text=RECENT
-FontColor=#ThemeInk#,255
-Hidden=(#MfdPage# <> 5)
+X=(1121*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=NET
+Hidden=(#PrimaryKey# <> 4)
+DynamicVariables=1
+FontWeight=700
 
-[TabOff5]
-Meter=String
-MeterStyle=TabStyle
-X=(1104*#Scale#-#BezelInset#)
-Text=RECENT
-Hidden=(#MfdPage# = 5)
-
-[TabHit5]
+[TabHit4]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1031*#Scale#-#BezelInset#)
-Y=(352*#Scale#-#InsetY#)
-W=(146*#Scale#)
-H=(42*#Scale#)
-LeftMouseUpAction=[!CommandMeasure LeftPages "Go(5)"]
+X=(1053*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "Go(4)"]
+MouseOverAction=[!ShowMeter BottomHint4][!Redraw]
+MouseLeaveAction=[!HideMeter BottomHint4][!Redraw]
+
+[KeyGlow5]
+Meter=String
+X=(1706*#Scale#)
+Y=(964*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeKeyFont#
+FontSize=(26*#Scale#)
+FontColor=#ThemeAccent#
+AntiAlias=1
+Text=F5
+Hidden=(#SecondaryKey# <> 5)
+DynamicVariables=1
+SolidColor=31,34,39,255
+Padding=4,3,4,3
+StringEffect=Border
+FontEffectColor=#ThemeAccent#,75
+FontWeight=600
 
 [RightF5]
 Meter=Image
 SolidColor=0,0,0,1
-X=(1745*#Scale#-#BezelInset#)
-Y=(1042*#Scale#-#InsetY#)
-W=(84*#Scale#)
-H=(78*#Scale#)
+X=(1648*#Scale#)
+Y=(912*#Scale#)
+W=(116*#Scale#)
+H=(104*#Scale#)
+MouseActionCursor=1
+LeftMouseUpAction=[!CommandMeasure LeftPages "OpenView(5)"]
 MouseOverAction=[!ShowMeter RightHint5][!Redraw]
 MouseLeaveAction=[!HideMeter RightHint5][!Redraw]
+
+
+[TabMask5]
+Meter=Shape
+X=(1258*#Scale#)
+Y=(1177*#Scale#)
+Shape=Rectangle 0,0,(123*#Scale#),(64*#Scale#),(9*#Scale#) | Fill Color #ThemeKeyGlow# | Stroke Color #ThemeKeyEdge# | StrokeWidth 1
+Shape2=Rectangle (-3*#Scale#),(-3*#Scale#),(129*#Scale#),(70*#Scale#),(11*#Scale#) | Fill Color #ThemeKeyGlow#,30 | StrokeWidth 0
+Hidden=(#PrimaryKey# <> 5)
+DynamicVariables=1
+
+[TabLit5]
+Meter=String
+X=(1320*#Scale#)
+Y=(1209*#Scale#)
+StringAlign=CenterCenter
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeKeyText#
+AntiAlias=1
+Text=FILES
+Hidden=(#PrimaryKey# <> 5)
+DynamicVariables=1
+FontWeight=700
+
+[TabHit5]
+Meter=Image
+SolidColor=0,0,0,1
+X=(1251*#Scale#)
+Y=(1170*#Scale#)
+W=(137*#Scale#)
+H=(77*#Scale#)
+MouseActionCursor=1
 LeftMouseUpAction=[!CommandMeasure LeftPages "Go(5)"]
+MouseOverAction=[!ShowMeter BottomHint5][!Redraw]
+MouseLeaveAction=[!HideMeter BottomHint5][!Redraw]
+
+[RightHint1]
+Meter=String
+X=(1706*#Scale#)
+Y=(374*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=System details
+Group=FixedHints
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BottomHint1]
+Meter=String
+Group=FixedHints
+X=(530*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+SolidColor=4,20,27,255
+AntiAlias=1
+Padding=5,2,5,2
+Text=System
+Hidden=1
+
+[RightHint2]
+Meter=String
+X=(1706*#Scale#)
+Y=(509*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Drive details
+Group=FixedHints
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BottomHint2]
+Meter=String
+Group=FixedHints
+X=(728*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+SolidColor=4,20,27,255
+AntiAlias=1
+Padding=5,2,5,2
+Text=Storage
+Hidden=1
+
+[RightHint3]
+Meter=String
+X=(1706*#Scale#)
+Y=(643*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=HW history
+Group=FixedHints
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BottomHint3]
+Meter=String
+Group=FixedHints
+X=(923*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+SolidColor=4,20,27,255
+AntiAlias=1
+Padding=5,2,5,2
+Text=Thermals
+Hidden=1
+
+[RightHint4]
+Meter=String
+X=(1706*#Scale#)
+Y=(777*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
+FontColor=#ThemeReadout#
+AntiAlias=1
+Text=Net history
+Group=FixedHints
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BottomHint4]
+Meter=String
+Group=FixedHints
+X=(1121*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+SolidColor=4,20,27,255
+AntiAlias=1
+Padding=5,2,5,2
+Text=Network
+Hidden=1
 
 [RightHint5]
 Meter=String
-MeterStyle=TabStyle
-X=(Round(1745*#Scale#)+Round(84*#Scale#)/2-#BezelInset#)
-Y=(1042*#Scale#-#InsetY#-4)
+X=(1706*#Scale#)
+Y=(912*#Scale#-4)
 StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(18*#Scale#)
 FontColor=#ThemeReadout#
-SolidColor=4,20,27,248
-W=(2*Round(224*#Scale#/2))
+AntiAlias=1
+Text=Processes
+Group=FixedHints
+Hidden=1
+SolidColor=4,20,27,250
+Padding=5,2,5,2
+
+[BottomHint5]
+Meter=String
+Group=FixedHints
+X=(1320*#Scale#)
+Y=(1170*#Scale#-4)
+StringAlign=CenterBottom
+FontFace=#ThemeFont#
+FontSize=(21*#Scale#)
+FontColor=#ThemeReadout#
+SolidColor=4,20,27,255
+AntiAlias=1
+Padding=5,2,5,2
 Text=Recent files
 Hidden=1
-DynamicVariables=0
-
-[MiniCPU]
-Meter=String
-MeterStyle=TabStyle
-X=(1270*#Scale#-#BezelInset#)
-FontSize=(18*#Scale#)
-MeasureName=CPUTemp
-Text=CPU %1 C
-NumOfDecimals=0
-
- 
-[MiniGPU]
-Meter=String
-MeterStyle=TabStyle
-X=(1435*#Scale#-#BezelInset#)
-FontSize=(18*#Scale#)
-MeasureName=GPUTemp
-Text=GPU %1 C
-NumOfDecimals=0
-
- 
-[MiniMEM]
-Meter=String
-MeterStyle=TabStyle
-X=(1590*#Scale#-#BezelInset#)
-FontSize=(18*#Scale#)
-MeasureName=Memory
-Percentual=1
-Text=MEM %1%
-NumOfDecimals=0

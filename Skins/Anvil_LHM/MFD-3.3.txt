@@ -1,0 +1,179 @@
+ANVIL MFD 3.3  /  GUIDE
+Right MFD  /  Page names and automatic switching
+
+Choose LOCAL for this theme or SHARED for all themes. Open F1 through
+F15, click EDIT, then click PAGE SETTINGS in the upper left of the display.
+Enter up to 18 characters and click Save. Click DONE to exit editing.
+Hover over a page key to see its name without changing pages.
+
+Reset name clears the field. Save the blank name to return to the
+original title. Cancel leaves the previous name untouched. Renaming a
+page keeps its key, position and shortcuts.
+
+Names are stored with the shortcuts in Right\*Buttons.inc. The current
+backup and restore tool includes them. Use version 3.3 or later to
+restore backups containing names. A backup from an older version has
+no custom page names and restores the corresponding defaults.
+
+See MFD-3.2.txt for monitoring and MFD-3.1.txt for shortcut editing.
+
+Right MFD  /  Automatic page switching
+
+Select LOCAL for this theme or SHARED for every theme. Select the page,
+click EDIT and PAGE SETTINGS. Browse to the application's .exe or type
+its filename, for example StarCitizen.exe. Click Save, then DONE.
+To remove the assignment, click Clear app, Save and DONE.
+
+Rainmeter checks the executable name about once per second. It never
+launches the selected program. Choose the game itself if the launcher
+stays open in the background. Two programs with the same filename match
+the same rule. Closing a window may leave a tray app running.
+
+The newest detected launch wins. When it exits, the previous running
+app's page returns, then your last manual page. Picking a page by hand
+overrides currently running matches until a new launch or a reload.
+Switching pauses during EDIT and while the profile menu is open.
+Loading a profile or refreshing the skin checks already-running apps.
+If multiple apps first appear together, the lowest page number wins.
+Assign each executable to a single page. If duplicated, the lowest
+number wins. Each page accepts one executable name.
+
+No rules are assigned by default. The names are saved with your
+shortcuts and included in backups. Use this build or newer for restore.
+
+Right MFD  /  Advanced button actions
+
+Choose LOCAL or SHARED, open a page and click EDIT. Select + ADD or
+an existing shortcut. Choose a Button action, review the suggested
+label, then Save and DONE. The original reserved speaker and headphone
+positions keep their device assignment behavior.
+
+Keyboard shortcut sends one key with optional Ctrl, Alt, Shift and
+Win modifiers. Windows directs the combination to the foreground app.
+Some games, elevated windows and system shortcuts may reject it.
+
+Media controls send Play / Pause, Next track, Previous track or Stop
+to Windows. The active player determines which commands it accepts.
+
+Volume / mute adjusts the default output by 2, 5 or 10 percentage
+points or toggles its mute state. Changing the level preserves mute.
+Microphone mute toggles the Windows default recording device. ON
+means unmuted. It does not indicate use by a program. A muted device
+shows MUTED and lights up. OFFLINE means no reading is available.
+Applications may have separate mute controls and device selections.
+
+Status checks run about every four seconds while a page contains
+volume or mic mute buttons. No audio is recorded. These buttons use
+the included Windows helper. No additional installation is needed.
+
+
+Left MFD  /  Warning thresholds
+
+Right-click the Left MFD and choose MFD Settings, then WARNINGS.
+The WARNINGS button in Hardware History (right bezel F3) opens the
+same panel. Use the + and - buttons or scroll over a value to adjust.
+
+CPU load, GPU load, RAM used, VRAM used and drive space used have
+independent thresholds from 1% to 100%. The default is 90%. Existing
+load settings carry forward for CPU, GPU, RAM and VRAM until changed.
+Drive space used applies to all volumes and does not mean disk activity.
+CPU and GPU temperature warnings must stay below critical temperature.
+
+A reading at or above the threshold uses the theme's warning color.
+The Storage page also marks a high percentage with an exclamation point.
+Hardware history shows a warning line for the selected load or temperature.
+Unavailable readings do not trigger warnings. These are visual indicators.
+
+DEFAULTS resets the current tab. CANCEL discards edits on both tabs.
+APPLY saves both tabs across themes. Warning-only edits preserve history.
+Use the updated backup tool to restore the new settings.
+
+
+Left MFD  /  Critical temperature overlay
+
+On System, a pulsing red heading replaces the ship when a reading
+reaches the critical temperature under MFD Settings > Warnings.
+The CPU and GPU use the main System readings. RAM uses the hottest
+reported memory module. Each drive uses its hottest reported sensor.
+Only affected components appear. Up to nine rows fit at once. For more
+than nine, the last row gives the remaining count. Open Thermals for detail.
+
+Each warning clears 5 C below the critical setting. The ship returns
+after the last alert clears if the hologram is enabled. Missing or stale
+readings are omitted and do not establish that the device is cool.
+
+For RAM and drives, right-click the Left MFD and select Enable RAM and
+drive temperatures (administrator approval) if standard access cannot
+read those sensors. Windows will request approval. The optional reader
+runs for this session and exits after the Left MFD stops checking in.
+No startup task or permanent permission is created. Available readings
+depend on hardware, drivers and access. Not all devices report them.
+
+
+Left MFD  /  Notification Center
+
+Click LOG on System, or right-click the Left MFD and choose Notification
+Center from any page. HW and SYS switch the hardware and status readouts.
+The number on LOG counts active alerts. Amber means a warning or missing
+reading. Red means at least one temperature is critical.
+
+Use ACTIVE ONLY to show current issues, with critical alerts first.
+SHOW HISTORY returns to the latest 100 events, newest first. Use the
+arrows or wheel to browse. Click a row for the corresponding view, or
+click the NOTIFICATIONS heading to go back.
+
+The log tracks CPU and GPU load and temperature, RAM and VRAM usage,
+available memory and drive temperatures, drive space, local drive
+connections, sampling gaps, and warning settings changes. A previously
+available reading missing for three samples is marked NO DATA.
+Sensors that have never reported a value cannot generate alerts.
+
+Times are local. By default, events clear on reload. To retain them,
+open MFD Settings > TUNING, enable Keep notification history and APPLY.
+The latest 100 events, including this session, are kept on this PC in
+%LOCALAPPDATA%\AnvilMFD-Notifications-v1.tsv. Hover for date and time.
+ACTIVE ONLY always uses live readings. Each reload starts a new check.
+Switching OFF and applying deletes the saved log and keeps current
+events in memory until reload. TUNING defaults also switch saving off.
+Backups include the preference but never include the log.
+
+RIGHT MFD - VOLUME SLIDER
+The slider follows the current Windows playback output. The wide option uses
+the next empty slot in the same row. EDIT shows both slots separately.
+Assigning the second slot returns the slider to its compact size.
+Switching outputs displays the selected device's volume.
+Click or drag the lower track to set volume, or roll the mouse wheel
+over the track for 1% steps. If MUTED, unmute first.
+To add a slider on another page or theme, select EDIT, then + ADD.
+Choose Volume slider / mute, select 1 or 2 buttons, save and exit EDIT.
+
+Left MFD  /  Independent themes
+
+Press F5 on the left bezel. Choose LEFT, RIGHT or CHRONO at the top,
+then select a theme. CHRONO controls the time, date and network panel.
+Choose ALL to apply the same theme to all three panels. The highlighted
+tab shows which panels will change. When themes differ, F5 opens on LEFT.
+Only changed panels reload. Enable saved history to retain events.
+
+RIGHT uses the selected theme's LOCAL buttons and pages. Choose SHARED
+on the Right MFD to keep one set across themes. Backups include all three
+choices. Restoring an older single-theme backup matches all three panels.
+
+Left MFD  /  Tuning
+
+Right-click the Left MFD, select MFD Settings and open TUNING.
+Use + and - or scroll over a value. APPLY saves all tabs. CANCEL
+discards pending changes. DEFAULTS resets only the current tab.
+Applying tuning reloads the panels and clears unsaved event history.
+
+Artwork brightness (40-100%) dims the frame and ship without dimming
+live text. Panel transparency (0-50%) affects the whole panel, including
+warnings. Lower transparency for better contrast. Readout text size
+(90-110%) adjusts readouts and shortcut labels. Long labels may clip
+at larger sizes. These choices apply across panels and themes.
+
+Chrono network refresh sets how often the two rates and graphs update.
+App switching check sets how often Right checks assigned applications.
+Choose 1, 2, 3 or 5 seconds. Longer intervals may miss brief changes.
+The clock, volume slider and temperature monitoring keep their normal
+timing. Use this version or newer to restore backups with tuning values.
